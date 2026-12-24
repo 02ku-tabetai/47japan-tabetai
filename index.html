@@ -36,9 +36,7 @@
       overflow-x: clip;
     }
 
-    /* ==========================================
-       ヘッダー・追従目次バー
-       ========================================== */
+    /* ヘッダー・追従ナビ */
     header {
       background-color: #845D47;
       background-image:
@@ -53,357 +51,131 @@
       text-align: center;
       transition: padding 0.35s ease;
     }
-    header.is-compact {
-      padding: 1.8rem 1rem 1.6rem;
-    }
+    header.is-compact { padding: 1.8rem 1rem 1.6rem; }
     .header-logo {
-      width: 720px;
-      max-width: 94%;
-      height: auto;
-      display: block;
-      margin: 0 auto;
+      width: 720px; max-width: 94%; height: auto; display: block; margin: 0 auto;
       filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.25));
       transition: width 0.35s ease, max-width 0.35s ease;
     }
-    header.is-compact .header-logo {
-      width: 500px;
-      max-width: 92%;
-    }
-
+    header.is-compact .header-logo { width: 500px; max-width: 92%; }
     #fallbackTitle { display: none; margin: 0; font-size: 1.6rem; color: #FFFDF9; }
 
     .sticky-nav {
-      position: sticky;
-      top: 0;
-      z-index: 150;
-      background: rgba(255, 253, 249, 0.96);
-			      backdrop-filter: blur(8px);
+      position: sticky; top: 0; z-index: 150;
+      background: rgba(255, 253, 249, 0.96); backdrop-filter: blur(8px);
       border-bottom: 1.5px solid var(--border-soft);
-      box-shadow: 0 3px 10px rgba(90, 56, 38, 0.06);
-      padding: 0.6rem 0.8rem;
+      box-shadow: 0 3px 10px rgba(90, 56, 38, 0.06); padding: 0.6rem 0.8rem;
     }
-    .sticky-nav-inner {
-      max-width: 1020px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-    }
+    .sticky-nav-inner { max-width: 1020px; margin: 0 auto; display: flex; justify-content: center; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
     .nav-link {
-      display: inline-block;
-      text-decoration: none;
-      color: var(--choco-brown);
-      font-size: 0.84rem;
-      font-weight: bold;
-      padding: 0.4rem 0.9rem;
-      border-radius: 999px;
-      white-space: nowrap;
-      transition: all 0.15s;
+      display: inline-block; text-decoration: none; color: var(--choco-brown); font-size: 0.84rem;
+      font-weight: bold; padding: 0.4rem 0.9rem; border-radius: 999px; white-space: nowrap; transition: all 0.15s;
     }
     .nav-link:hover { background: var(--unvisited); }
-    .nav-link.active {
-      background: var(--choco-brown);
-      color: #fff;
-      box-shadow: 0 2px 6px rgba(90, 56, 38, 0.18);
-    }
+    .nav-link.active { background: var(--choco-brown); color: #fff; box-shadow: 0 2px 6px rgba(90, 56, 38, 0.18); }
 
-    /* ==========================================
-       メインコンテナ・共通カード
-       ========================================== */
+    /* メイン・共通カード */
     main { max-width: 1020px; margin: 0 auto; padding: 1.6rem 1rem 4rem; }
-
     .card {
-      background: var(--card-bg);
-      border-radius: 18px;
-      padding: 1.5rem;
-      margin-bottom: 1.5rem;
-      border: 1.5px solid var(--border-soft);
-      box-shadow: 0 3px 12px rgba(90, 56, 38, 0.04);
-      scroll-margin-top: 70px;
+      background: var(--card-bg); border-radius: 18px; padding: 1.5rem; margin-bottom: 1.5rem;
+      border: 1.5px solid var(--border-soft); box-shadow: 0 3px 12px rgba(90, 56, 38, 0.04); scroll-margin-top: 70px;
     }
     h2 {
-      margin-top: 0;
-      font-size: 1.25rem;
-      border-left: 6px solid var(--done-orange);
-      padding-left: 0.75rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.4rem;
+      margin-top: 0; font-size: 1.25rem; border-left: 6px solid var(--done-orange); padding-left: 0.75rem;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem;
     }
 
-    /* 「このサイトについて」カード */
+    /* 「このサイトについて」 */
     .intro-card { background: #FFFDF9; }
     .intro-card h2 { border-left-color: var(--next-pink); }
-    .intro-text {
-      margin: 0;
-      font-size: 0.94rem;
-      font-weight: bold;
-      color: var(--choco-brown);
-      white-space: pre-line;
-      line-height: 1.7;
-    }
-
-    .status-pill-row {
-      display: flex;
-      justify-content: flex-start;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-top: 0.85rem;
-    }
+    .intro-text { margin: 0; font-size: 0.94rem; font-weight: bold; color: var(--choco-brown); white-space: pre-line; line-height: 1.7; }
+    .status-pill-row { display: flex; justify-content: flex-start; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.85rem; }
     .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      background: #FAF6F0;
-      border: 1px solid #E2D5C7;
-      color: var(--muted-text);
-      font-size: 0.76rem;
-      font-weight: bold;
-      padding: 0.22rem 0.75rem;
-      border-radius: 999px;
+      display: inline-flex; align-items: center; gap: 0.3rem; background: #FFF4EB;
+      border: 1px solid #FFD2B3; color: #C9530E; font-size: 0.76rem; font-weight: bold; padding: 0.22rem 0.75rem; border-radius: 999px;
     }
-    .status-pill.highlight {
-      background: #FFF4EB;
-      border-color: #FFD2B3;
-      color: #C9530E;
-    }
-
-    .steps-section {
-      margin-top: 1.1rem;
-      padding-top: 1rem;
-      border-top: 1.5px dashed #E8DFD5;
-    }
-    .steps-heading {
-      font-size: 0.8rem;
-      font-weight: bold;
-      color: var(--muted-text);
-      margin-bottom: 0.65rem;
-      letter-spacing: 0.05em;
-    }
-    .steps-grid {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr auto 1fr;
-      align-items: stretch;
-      gap: 0.55rem;
-      text-align: left;
-    }
-    .step-box {
-      background: #FFFFFF;
-      border: 1.5px solid var(--border-soft);
-      border-radius: 12px;
-      padding: 0.75rem 0.85rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-    }
-    .step-num {
-      display: inline-block;
-      align-self: flex-start;
-      font-size: 0.7rem;
-      font-weight: bold;
-      color: #fff;
-      background: var(--choco-brown);
-      padding: 0.1rem 0.5rem;
-      border-radius: 999px;
-    }
+    .steps-section { margin-top: 1.1rem; padding-top: 1rem; border-top: 1.5px dashed #E8DFD5; }
+    .steps-heading { font-size: 0.8rem; font-weight: bold; color: var(--muted-text); margin-bottom: 0.65rem; letter-spacing: 0.05em; }
+    .steps-grid { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: stretch; gap: 0.55rem; text-align: left; }
+    .step-box { background: #FFFFFF; border: 1.5px solid var(--border-soft); border-radius: 12px; padding: 0.75rem 0.85rem; display: flex; flex-direction: column; gap: 0.25rem; }
+    .step-num { display: inline-block; align-self: flex-start; font-size: 0.7rem; font-weight: bold; color: #fff; background: var(--choco-brown); padding: 0.1rem 0.5rem; border-radius: 999px; }
     .step-box.s2 .step-num { background: var(--done-orange); }
     .step-box.s3 .step-num { background: var(--next-pink); }
     .step-title { font-size: 0.88rem; font-weight: bold; color: var(--choco-brown); }
     .step-desc { font-size: 0.77rem; color: var(--muted-text); line-height: 1.45; }
-    .step-arrow {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--done-orange);
-      font-weight: bold;
-      font-size: 1rem;
-    }
+    .step-arrow { display: flex; align-items: center; justify-content: center; color: var(--done-orange); font-weight: bold; font-size: 1rem; }
 
-    /* ==========================================
-       PROFILE セクション
-       ========================================== */
-    .profile-card {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(135deg, #FFFFFF 55%, #FFF8F1 100%);
-    }
-    .profile-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      z-index: 1;
-    }
-    .profile-illust-box {
-      flex-shrink: 0;
-      width: 280px;
-      text-align: center;
-      position: relative;
-      padding: 0.4rem 0;
-    }
+    /* PROFILE */
+    .profile-card { position: relative; overflow: hidden; background: linear-gradient(135deg, #FFFFFF 55%, #FFF8F1 100%); }
+    .profile-wrap { position: relative; display: flex; align-items: center; gap: 2rem; z-index: 1; }
+    .profile-illust-box { flex-shrink: 0; width: 280px; text-align: center; position: relative; padding: 0.4rem 0; }
     .profile-illust {
-      height: 380px;
-      width: auto;
-      max-width: 100%;
-      object-fit: contain;
-      display: block;
-      margin: 0 auto;
+      height: 380px; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto;
       filter: drop-shadow(0 10px 18px rgba(90, 56, 38, 0.14));
-      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
-      cursor: pointer;
-      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1); cursor: pointer; -webkit-tap-highlight-color: transparent;
     }
-    @media (hover: hover) {
-      .profile-illust:hover { transform: translateY(-4px) scale(1.04); }
-    }
+    @media (hover: hover) { .profile-illust:hover { transform: translateY(-4px) scale(1.04); } }
     .profile-illust:active { transform: scale(0.96); }
     .profile-illust.is-zoomed { transform: translateY(-4px) scale(1.06); }
-
     .illust-caption {
-      display: inline-block;
-      margin-top: 0.45rem;
-      padding: 0.15rem 0.7rem;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--border-soft);
-      font-size: 0.72rem;
-      color: var(--muted-text);
+      display: inline-block; margin-top: 0.45rem; padding: 0.15rem 0.7rem; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85); border: 1px solid var(--border-soft); font-size: 0.72rem; color: var(--muted-text);
     }
-
     .profile-body { flex: 1; min-width: 0; width: 100%; }
     .prof-quote {
-      display: inline-block;
-      background: #FFF0F5;
-      color: #D12C68;
-      border: 1.5px solid #FFC2D8;
-      font-size: 0.9rem;
-      font-weight: bold;
-      padding: 0.32rem 0.95rem;
-      border-radius: 999px;
-      margin-bottom: 0.75rem;
-      box-shadow: 0 2px 8px rgba(255, 77, 141, 0.1);
+      display: inline-block; background: #FFF0F5; color: #D12C68; border: 1.5px solid #FFC2D8;
+      font-size: 0.9rem; font-weight: bold; padding: 0.32rem 0.95rem; border-radius: 999px;
+      margin-bottom: 0.75rem; box-shadow: 0 2px 8px rgba(255, 77, 141, 0.1);
     }
-    .profile-name-block {
-      margin-bottom: 0.7rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 2px dotted #E6D8CA;
-    }
-    .profile-ruby {
-      display: block;
-      font-size: 0.76rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--done-orange);
-      font-weight: bold;
-      margin-bottom: 0.1rem;
-    }
+    .profile-name-block { margin-bottom: 0.7rem; padding-bottom: 0.6rem; border-bottom: 2px dotted #E6D8CA; }
+    .profile-ruby { display: block; font-size: 0.76rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--done-orange); font-weight: bold; margin-bottom: 0.1rem; }
     .profile-name { font-size: 1.85rem; font-weight: bold; margin: 0; letter-spacing: 0.04em; line-height: 1.25; }
     .profile-lead { font-size: 0.94rem; font-weight: bold; color: var(--muted-text); margin: 0.35rem 0 0; }
-
-    .prof-spec-list {
-      background: #FAF6F0;
-      border: 1px solid #EDE3D8;
-      border-radius: 14px;
-      padding: 0.85rem 1rem;
-      margin: 0.85rem 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
+    .prof-spec-list { background: #FAF6F0; border: 1px solid #EDE3D8; border-radius: 14px; padding: 0.85rem 1rem; margin: 0.85rem 0; display: flex; flex-direction: column; gap: 0.6rem; }
     .prof-spec-item { display: flex; align-items: flex-start; gap: 0.65rem; font-size: 0.9rem; }
     .prof-spec-label {
-      flex-shrink: 0;
-      background: #FFFFFF;
-      border: 1px solid #E5D7C8;
-      color: var(--choco-brown);
-      font-size: 0.78rem;
-      font-weight: bold;
-      padding: 0.18rem 0.6rem;
-      border-radius: 8px;
-      min-width: 110px;
-      text-align: center;
-      margin-top: 0.1rem;
+      flex-shrink: 0; background: #FFFFFF; border: 1px solid #E5D7C8; color: var(--choco-brown);
+      font-size: 0.78rem; font-weight: bold; padding: 0.18rem 0.6rem; border-radius: 8px; min-width: 110px; text-align: center; margin-top: 0.1rem;
     }
     .prof-spec-text { flex: 1; color: var(--choco-brown); line-height: 1.55; word-break: break-word; }
-
     .prof-closing {
-      background: #FFF9F2;
-      border: 1.5px dashed #E8B88A;
-      border-radius: 12px;
-      padding: 0.55rem 0.9rem;
-      font-size: 0.88rem;
-      font-weight: bold;
-      color: #B85214;
-      text-align: center;
-      margin-bottom: 0.85rem;
+      background: #FFF9F2; border: 1.5px dashed #E8B88A; border-radius: 12px;
+      padding: 0.55rem 0.9rem; font-size: 0.88rem; font-weight: bold; color: #B85214; text-align: center; margin-bottom: 0.85rem;
     }
-
     .profile-tags { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.95rem; }
-    .profile-tag {
-      background: #FFFFFF;
-      border: 1px solid #E2D5C7;
-      color: var(--muted-text);
-      font-size: 0.75rem;
-      font-weight: bold;
-      padding: 0.18rem 0.6rem;
-      border-radius: 999px;
-    }
+    .profile-tag { background: #FFFFFF; border: 1px solid #E2D5C7; color: var(--muted-text); font-size: 0.75rem; font-weight: bold; padding: 0.18rem 0.6rem; border-radius: 999px; }
     .profile-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
     .profile-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.35rem;
-      padding: 0.5rem 1.15rem;
-      border-radius: 999px;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: bold;
-      color: #fff;
-      box-shadow: 0 3px 10px rgba(90, 56, 38, 0.14);
-      transition: transform 0.15s, opacity 0.15s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.5rem 1.15rem;
+      border-radius: 999px; text-decoration: none; font-size: 0.85rem; font-weight: bold; color: #fff;
+      box-shadow: 0 3px 10px rgba(90, 56, 38, 0.14); transition: transform 0.15s, opacity 0.15s;
     }
     .profile-btn:hover { transform: translateY(-2px); opacity: 0.94; }
 
-    /* ==========================================
-       47都道府県 旅の記録
-       ========================================== */
+    /* 旅の記録 */
     .progress-wrap { margin-bottom: 0.75rem; }
     .progress-bar-bg { background: var(--unvisited); border-radius: 999px; height: 14px; overflow: hidden; }
     .progress-bar-fill { background: var(--done-orange); height: 100%; width: 0%; transition: width 0.5s ease; }
-
     .area-grid { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.15rem; }
     .area-badge {
       display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.76rem; font-weight: bold;
-      padding: 0.25rem 0.65rem; border-radius: 8px; background: var(--unvisited);
-      color: var(--muted-text); border: 1px solid #E2D7CC;
+      padding: 0.25rem 0.65rem; border-radius: 8px; background: var(--unvisited); color: var(--muted-text); border: 1px solid #E2D7CC;
     }
     .area-badge.has-progress { background: #FFF6EE; color: var(--choco-brown); border-color: #FFD1AD; }
-    .area-badge.completed {
-      background: var(--done-orange); color: #fff; border-color: var(--done-orange);
-      box-shadow: 0 2px 6px rgba(255, 138, 61, 0.28);
-    }
+    .area-badge.completed { background: var(--done-orange); color: #fff; border-color: var(--done-orange); box-shadow: 0 2px 6px rgba(255, 138, 61, 0.28); }
 
-    .map-controls {
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.1rem;
-    }
-    .view-tabs { display: flex; gap: 0.55rem; flex-wrap: wrap; }
+    .map-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.1rem; }
+    .view-tabs { display: flex; gap: 0.45rem; flex-wrap: wrap; }
     .tab-btn {
-      padding: 0.5rem 1.1rem; border-radius: 999px; border: 1.5px solid #D9CEC2;
+      padding: 0.48rem 1.05rem; border-radius: 999px; border: 1.5px solid #D9CEC2;
       background: #fff; color: var(--choco-brown); font-weight: bold; font-family: inherit;
-      cursor: pointer; font-size: 0.88rem; transition: all 0.15s;
+      cursor: pointer; font-size: 0.85rem; transition: all 0.15s;
     }
     .tab-btn:hover { background: #FAF6F0; }
     .tab-btn.active { background: var(--choco-brown); border-color: var(--choco-brown); color: #fff; }
-
     .playlist-btn {
-      display: inline-block; padding: 0.5rem 1.1rem; border-radius: 999px; text-decoration: none;
-      font-size: 0.85rem; font-weight: bold; color: #fff; background: var(--next-pink);
+      display: inline-block; padding: 0.48rem 1.05rem; border-radius: 999px; text-decoration: none;
+      font-size: 0.84rem; font-weight: bold; color: #fff; background: var(--next-pink);
       box-shadow: 0 2px 6px rgba(255, 77, 141, 0.25); transition: transform 0.15s, opacity 0.15s;
     }
     .playlist-btn:hover { transform: translateY(-2px); opacity: 0.92; }
@@ -413,21 +185,14 @@
     .dot { width: 13px; height: 13px; border-radius: 4px; display: inline-block; }
 
     .map-scroll { width: 100%; padding: 4px 2px 6px; }
-    .japan-map {
-      display: grid; grid-template-columns: repeat(14, minmax(0, 1fr));
-      grid-template-rows: repeat(11, 36px); gap: 4px; width: 100%;
-    }
+    .japan-map { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); grid-template-rows: repeat(11, 36px); gap: 4px; width: 100%; }
     .pref-tile {
       border: none; border-radius: 7px; font-size: 0.72rem; font-weight: bold; cursor: pointer;
       display: flex; align-items: center; justify-content: center; text-align: center;
       transition: transform 0.12s, box-shadow 0.12s; padding: 2px; font-family: inherit; line-height: 1.1; min-width: 0;
     }
     .pref-tile:hover { transform: translateY(-2px); box-shadow: 0 3px 6px rgba(90,56,38,0.16); }
-    .pref-tile.selected {
-      transform: scale(1.08);
-      box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4.5px var(--highlight-gold), 0 4px 10px rgba(255, 193, 7, 0.45);
-      z-index: 3;
-    }
+    .pref-tile.selected { transform: scale(1.08); box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4.5px var(--highlight-gold), 0 4px 10px rgba(255, 193, 7, 0.45); z-index: 3; }
     .status-done { background: var(--done-orange); color: #fff; }
     .status-next { background: var(--next-pink); color: #fff; }
     .status-none { background: var(--unvisited); color: var(--muted-text); }
@@ -446,10 +211,7 @@
     .ep-pref { font-size: 1.02rem; font-weight: bold; margin: 0.1rem 0; }
     .ep-sub { font-size: 0.76rem; color: var(--muted-text); }
 
-    .detail-box {
-      margin-top: 1.3rem; padding: 1.3rem; border-radius: 14px;
-      background: #FCF9F5; border: 1.5px solid var(--border-soft); display: none;
-    }
+    .detail-box { margin-top: 1.3rem; padding: 1.3rem; border-radius: 14px; background: #FCF9F5; border: 1.5px solid var(--border-soft); display: none; scroll-margin-top: 72px; }
     .detail-box.active { display: block; }
     .detail-header { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1rem; }
     .detail-header h3 { margin: 0; font-size: 1.35rem; }
@@ -464,229 +226,95 @@
     .ep-video-card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(90, 56, 38, 0.12); }
     .ep-thumb-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #222; }
     .ep-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ep-play-badge {
-      position: absolute; bottom: 8px; right: 8px; background: rgba(229, 57, 53, 0.92); color: #fff;
-      padding: 0.28rem 0.8rem; border-radius: 999px; font-size: 0.78rem; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.25);
-    }
+    .ep-play-badge { position: absolute; bottom: 8px; right: 8px; background: rgba(229, 57, 53, 0.92); color: #fff; padding: 0.28rem 0.8rem; border-radius: 999px; font-size: 0.78rem; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.25); }
     .ep-video-info { padding: 0.8rem 0.95rem; }
-    .ep-video-step {
-      display: inline-block; font-size: 0.75rem; font-weight: bold; color: #fff;
-      background: var(--done-orange); padding: 0.15rem 0.6rem; border-radius: 6px; margin-bottom: 0.3rem;
-    }
+    .ep-video-step { display: inline-block; font-size: 0.75rem; font-weight: bold; color: #fff; background: var(--done-orange); padding: 0.15rem 0.6rem; border-radius: 6px; margin-bottom: 0.3rem; }
     .ep-video-step.eat { background: var(--next-pink); }
     .ep-video-title { font-size: 0.98rem; font-weight: bold; word-break: break-word; }
 
-    /* ==========================================
-       🎯 模擬ルーレット（2段階） セクション
-       ========================================== */
+    .detail-pickup-box { background: #FFFFFF; border: 1.5px dashed #E5C8B0; border-radius: 12px; padding: 0.75rem 0.95rem; margin-bottom: 0.9rem; }
+    .detail-pickup-title { font-size: 0.8rem; font-weight: bold; color: #C9530E; margin-bottom: 0.45rem; }
+    .pickup-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .pickup-jump-btn {
+      display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.78rem; font-weight: bold;
+      text-decoration: none; background: #FFF6EE; color: var(--choco-brown);
+      border: 1px solid #FFD2B3; padding: 0.25rem 0.7rem; border-radius: 999px; transition: all 0.12s;
+    }
+    .pickup-jump-btn:hover { background: var(--done-orange); color: #fff; border-color: var(--done-orange); }
+    .review-disclaimer { font-size: 0.76rem; color: var(--muted-text); background: #FFFFFF; border: 1px solid #E5D9CC; border-radius: 10px; padding: 0.42rem 0.8rem; margin-bottom: 0.85rem; }
+
+    /* 🎯 模擬ルーレット */
     .tool-btn {
-      border: 1.5px solid #D9CEC2;
-      background: #fff;
-      color: var(--choco-brown);
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: bold;
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.15s;
+      border: 1.5px solid #D9CEC2; background: #fff; color: var(--choco-brown); font-family: inherit;
+      font-size: 0.78rem; font-weight: bold; padding: 0.3rem 0.75rem; border-radius: 999px; cursor: pointer; transition: all 0.15s;
     }
     .tool-btn:hover { background: var(--unvisited); }
     .tool-btn.active { background: var(--choco-brown); color: #fff; border-color: var(--choco-brown); }
-
-    .roulette-stepper {
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.3rem;
-    }
-    .r-step-pill {
-      font-size: 0.78rem;
-      font-weight: bold;
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      background: var(--unvisited);
-      color: var(--muted-text);
-      border: 1.5px solid transparent;
-    }
+    .roulette-stepper { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 0.3rem; }
+    .r-step-pill { font-size: 0.78rem; font-weight: bold; padding: 0.25rem 0.75rem; border-radius: 999px; background: var(--unvisited); color: var(--muted-text); border: 1.5px solid transparent; }
     .r-step-pill.active { background: #FFF4EB; color: #D45B12; border-color: var(--done-orange); }
     .r-step-pill.done { background: var(--done-orange); color: #fff; }
     .r-step-pill.active-pink { background: #FFF0F5; color: #D12C68; border-color: var(--next-pink); }
-
-    .roulette-layout {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.2rem;
-      margin-top: 0.8rem;
-    }
-    .wheel-stage {
-      position: relative;
-      width: 100%;
-      max-width: 410px;
-      aspect-ratio: 1 / 1;
-      flex-shrink: 0;
-    }
+    .roulette-layout { display: flex; align-items: center; justify-content: center; gap: 2.2rem; margin-top: 0.8rem; }
+    .wheel-stage { position: relative; width: 100%; max-width: 410px; aspect-ratio: 1 / 1; flex-shrink: 0; }
     .wheel-pointer {
-      position: absolute;
-      top: -12px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 0;
-      height: 0;
-      border-left: 15px solid transparent;
-      border-right: 15px solid transparent;
-      border-top: 28px solid var(--next-pink);
-      filter: drop-shadow(0 3px 5px rgba(90, 56, 38, 0.35));
-      z-index: 5;
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%); width: 0; height: 0;
+      border-left: 15px solid transparent; border-right: 15px solid transparent; border-top: 28px solid var(--next-pink);
+      filter: drop-shadow(0 3px 5px rgba(90, 56, 38, 0.35)); z-index: 5;
     }
-    #rouletteCanvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-      filter: drop-shadow(0 6px 16px rgba(90, 56, 38, 0.15));
-    }
+    #rouletteCanvas { width: 100%; height: 100%; display: block; filter: drop-shadow(0 6px 16px rgba(90, 56, 38, 0.15)); }
     .wheel-center-cap {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: #FFFDF9;
-      border: 4px solid var(--choco-brown);
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      pointer-events: none;
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 58px; height: 58px; border-radius: 50%; background: #FFFDF9; border: 4px solid var(--choco-brown);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; pointer-events: none;
     }
-
-    .roulette-panel {
-      flex: 1;
-      min-width: 0;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-    .roulette-status-box {
-      background: #FAF6F0;
-      border: 1.5px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 0.9rem 1.1rem;
-      font-size: 0.88rem;
-    }
+    .roulette-panel { flex: 1; min-width: 0; width: 100%; display: flex; flex-direction: column; gap: 0.85rem; }
+    .roulette-status-box { background: #FAF6F0; border: 1.5px solid var(--border-soft); border-radius: 14px; padding: 0.9rem 1.1rem; font-size: 0.88rem; }
     .roulette-count { font-size: 1.02rem; font-weight: bold; margin-bottom: 0.25rem; }
     .roulette-pool-preview { font-size: 0.8rem; color: var(--muted-text); line-height: 1.5; }
-    .roulette-option-row {
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.82rem;
-      color: var(--muted-text);
-      margin-top: 0.55rem;
-      cursor: pointer;
-    }
+    .roulette-option-row { display: flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; color: var(--muted-text); margin-top: 0.55rem; cursor: pointer; }
     .roulette-option-row input { width: auto; padding: 0; margin: 0; }
-
     .spin-btn {
-      width: 100%;
-      padding: 0.95rem 1.4rem;
-      border-radius: 999px;
-      border: none;
-      background: linear-gradient(135deg, var(--done-orange), var(--next-pink));
-      color: #fff;
-      font-family: inherit;
-      font-size: 1.1rem;
-      font-weight: bold;
-      cursor: pointer;
-      box-shadow: 0 5px 16px rgba(255, 77, 141, 0.35);
-      transition: transform 0.15s, opacity 0.15s;
+      width: 100%; padding: 0.95rem 1.4rem; border-radius: 999px; border: none;
+      background: linear-gradient(135deg, var(--done-orange), var(--next-pink)); color: #fff; font-family: inherit;
+      font-size: 1.1rem; font-weight: bold; cursor: pointer; box-shadow: 0 5px 16px rgba(255, 77, 141, 0.35); transition: transform 0.15s, opacity 0.15s;
     }
     .spin-btn:hover:not(:disabled) { transform: translateY(-2px); }
     .spin-btn:active:not(:disabled) { transform: scale(0.98); }
     .spin-btn:disabled { opacity: 0.6; cursor: not-allowed; }
-
     .roulette-result {
-      display: none;
-      background: #FFF9F2;
-      border: 2.5px solid var(--done-orange);
-      border-radius: 16px;
-      padding: 1.05rem;
-      text-align: center;
-      box-shadow: 0 5px 16px rgba(255, 138, 61, 0.2);
-      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      display: none; background: #FFF9F2; border: 2.5px solid var(--done-orange); border-radius: 16px;
+      padding: 1.05rem; text-align: center; box-shadow: 0 5px 16px rgba(255, 138, 61, 0.2); animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
     .roulette-result.show { display: block; }
     .roulette-result.final { border-color: var(--next-pink); background: #FFF5F8; }
-    @keyframes popIn {
-      0% { transform: scale(0.85); opacity: 0; }
-      100% { transform: scale(1); opacity: 1; }
-    }
+    @keyframes popIn { 0% { transform: scale(0.85); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
     .result-sub { font-size: 0.84rem; font-weight: bold; color: var(--next-pink); }
     .result-pref { font-size: 2rem; font-weight: bold; color: var(--choco-brown); margin: 0.2rem 0 0.45rem; }
     .result-hint { font-size: 0.8rem; color: var(--muted-text); margin-bottom: 0.7rem; }
     .result-actions { display: flex; gap: 0.45rem; justify-content: center; flex-wrap: wrap; }
     .result-sub-btn {
-      border: 1.5px solid var(--border-soft);
-      background: #fff;
-      color: var(--choco-brown);
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: bold;
-      padding: 0.38rem 0.85rem;
-      border-radius: 999px;
-      cursor: pointer;
+      border: 1.5px solid var(--border-soft); background: #fff; color: var(--choco-brown);
+      font-family: inherit; font-size: 0.78rem; font-weight: bold; padding: 0.38rem 0.85rem; border-radius: 999px; cursor: pointer;
     }
     .result-sub-btn:hover { background: var(--unvisited); }
-
-    details.target-editor {
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      border-radius: 12px;
-      padding: 0.65rem 0.9rem;
-      font-size: 0.82rem;
-    }
+    details.target-editor { background: #fff; border: 1px solid var(--border-soft); border-radius: 12px; padding: 0.65rem 0.9rem; font-size: 0.82rem; }
     details.target-editor summary { cursor: pointer; font-weight: bold; color: var(--muted-text); }
-    .target-checks {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
-      gap: 0.35rem;
-      margin-top: 0.7rem;
-      max-height: 180px;
-      overflow-y: auto;
-    }
+    .target-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 0.35rem; margin-top: 0.7rem; max-height: 180px; overflow-y: auto; }
     .target-check-item { display: flex; align-items: center; gap: 0.25rem; font-size: 0.78rem; cursor: pointer; }
     .target-check-item input { width: auto; padding: 0; }
-
     .confetti-layer { position: fixed; inset: 0; pointer-events: none; z-index: 1200; overflow: hidden; }
-    .confetti-piece {
-      position: absolute; width: 10px; height: 10px; top: -15px; border-radius: 2px;
-      animation: confettiFall 2.4s linear forwards;
-    }
-    @keyframes confettiFall {
-      0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
-      100% { transform: translateY(105vh) rotate(540deg); opacity: 0; }
-    }
+    .confetti-piece { position: absolute; width: 10px; height: 10px; top: -15px; border-radius: 2px; animation: confettiFall 2.4s linear forwards; }
+    @keyframes confettiFall { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(105vh) rotate(540deg); opacity: 0; } }
 
-    /* ==========================================
-       食べたもの検索・集計グラフ・リスト
-       ========================================== */
+    /* 食べたもの検索・集計グラフ・注目フィルタ */
     .filters { display: grid; grid-template-columns: 2fr 1fr; gap: 0.65rem; margin-bottom: 1rem; }
     input, select {
       width: 100%; padding: 0.62rem 0.85rem; border: 1.5px solid #D9CEC2; border-radius: 10px;
       font-size: 0.92rem; font-family: inherit; color: var(--choco-brown); background: #fff;
     }
     input:focus, select:focus { outline: none; border-color: var(--choco-brown); }
-
-    .stats-panel {
-      background: #FCF9F5; border: 1.5px solid var(--border-soft); border-radius: 14px;
-      padding: 0.95rem 1.05rem; margin-bottom: 1.1rem;
-    }
+    .stats-panel { background: #FCF9F5; border: 1.5px solid var(--border-soft); border-radius: 14px; padding: 0.95rem 1.05rem; margin-bottom: 0.95rem; }
     .stats-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
     .stats-title { font-size: 0.82rem; font-weight: bold; color: var(--muted-text); }
     .reset-cat-btn {
@@ -694,11 +322,9 @@
       font-weight: bold; padding: 0.2rem 0.65rem; border-radius: 999px; cursor: pointer; font-family: inherit;
     }
     .reset-cat-btn.active { background: var(--choco-brown); color: #fff; border-color: var(--choco-brown); }
-
     .stack-bar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: var(--unvisited); margin-bottom: 0.75rem; gap: 1.5px; }
     .stack-seg { height: 100%; cursor: pointer; transition: opacity 0.15s; }
     .stack-seg:hover { opacity: 0.8; }
-
     .cat-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
     .cat-stat-card {
       background: #fff; border: 1.5px solid #EAE0D5; border-radius: 10px; padding: 0.45rem 0.65rem;
@@ -713,7 +339,21 @@
     .cat-mini-bar-bg { height: 6px; border-radius: 999px; background: #F3ECE4; overflow: hidden; }
     .cat-mini-bar-fill { height: 100%; border-radius: 999px; }
 
-    /* カテゴリタグ配色 */
+    .scene-filter-wrap { background: #FFFDF9; border: 1.5px solid var(--border-soft); border-radius: 14px; padding: 0.8rem 1rem; margin-bottom: 0.9rem; }
+    .scene-filter-title { font-size: 0.8rem; font-weight: bold; color: var(--muted-text); margin-bottom: 0.48rem; }
+    .scene-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .scene-chip {
+      border: 1.5px solid #DFD4C8; background: #FFFFFF; color: var(--choco-brown); font-family: inherit;
+      font-size: 0.78rem; font-weight: bold; padding: 0.32rem 0.78rem; border-radius: 999px; cursor: pointer; transition: all 0.14s;
+    }
+    .scene-chip:hover { border-color: var(--done-orange); background: #FFF9F3; }
+    .scene-chip.active { background: var(--choco-brown); border-color: var(--choco-brown); color: #FFFFFF; }
+    .scene-chip.t-pick.active    { background: #E84A7F; border-color: #E84A7F; }
+    .scene-chip.t-scene.active   { background: #3D8B40; border-color: #3D8B40; }
+    .scene-chip.t-spicy.active   { background: #D63B22; border-color: #D63B22; }
+    .scene-chip.t-quirky.active  { background: #7D5BA6; border-color: #7D5BA6; }
+    .scene-chip.t-caution.active { background: #C27803; border-color: #C27803; }
+
     .tag.cat-sweets    { background: #FFF0F5; color: #C2275E; border-color: #FFBBD2; }
     .tag.cat-drink     { background: #EBF7FF; color: #1971A8; border-color: #A8D8F8; }
     .tag.cat-side      { background: #FFF0E5; color: #B84C14; border-color: #F7C29E; }
@@ -721,151 +361,121 @@
     .tag.cat-soup      { background: #FFF6DC; color: #9E6200; border-color: #F2D27A; }
     .tag.cat-seasoning { background: #F4ECE4; color: #5A3826; border-color: #D4BFA9; }
 
+    .rank-badge { font-size: 0.71rem; font-weight: bold; padding: 0.12rem 0.5rem; border-radius: 6px; border: 1px solid transparent; white-space: nowrap; }
+    .rank-pick    { background: #FFF0F5; color: #C2275E; border-color: #FFBBD2; }
+    .rank-scene   { background: #EDF8EA; color: #2E6F29; border-color: #B4DBA8; }
+    .rank-spicy   { background: #FFEBE6; color: #C02A12; border-color: #FFB4A6; }
+    .rank-quirky  { background: #F5EFFA; color: #6B4694; border-color: #D7C2EC; }
+    .rank-caution { background: #FFF6DC; color: #9E6200; border-color: #F2D27A; }
+
     .souvenir-list { background: #fff; border: 1.5px solid var(--border-soft); border-radius: 12px; overflow: hidden; }
-    .item-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-      padding: 0.72rem 0.95rem; border-bottom: 1px solid #F3ECE4; transition: background 0.1s;
-    }
+    .item-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.72rem 0.95rem; border-bottom: 1px solid #F3ECE4; transition: background 0.1s; }
     .item-row:last-child { border-bottom: none; }
     .item-row:hover { background: #FCF9F5; }
-    .item-main { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; flex: 1; min-width: 0; }
+    .item-main { display: flex; flex-direction: column; align-items: flex-start; gap: 0.14rem; flex: 1; min-width: 0; }
     .item-right { display: flex; align-items: center; justify-content: flex-end; gap: 0.55rem; flex-shrink: 0; }
     .item-tags { display: flex; gap: 0.35rem; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
-    .tag {
-      font-size: 0.73rem; padding: 0.14rem 0.5rem; border-radius: 6px;
-      border: 1px solid transparent; font-weight: bold; white-space: nowrap;
-    }
+    .tag { font-size: 0.73rem; padding: 0.14rem 0.5rem; border-radius: 6px; border: 1px solid transparent; font-weight: bold; white-space: nowrap; }
     .tag.pref { background: var(--unvisited); color: var(--choco-brown); border-color: #DFD5CA; }
     .item-title-link {
-      font-weight: bold;
-      font-size: 0.95rem;
+      font-weight: bold; font-size: 0.95rem; color: var(--choco-brown); text-decoration: none;
+      border-bottom: 1px dashed #CDBFB2; word-break: break-word; transition: color 0.12s, border-color 0.12s;
+    }
+    .item-title-link:hover { color: #D45B12; border-bottom: 1.5px solid #D45B12; }
+    .item-ext-mark { font-size: 0.72rem; color: var(--muted-text); margin-left: 0.25rem; font-weight: normal; }
+/* チャット風の吹き出しデザイン */
+    .item-hook {
+      position: relative;
+      margin-top: 0.32rem;
+      margin-left: 36px;
+      padding: 0.42rem 0.78rem;
+      font-size: 0.8rem;
+      line-height: 1.48;
       color: var(--choco-brown);
-      text-decoration: none;
-      border-bottom: 1px dashed #CDBFB2;
-      word-break: break-word;
-      transition: color 0.12s, border-color 0.12s;
+      background: #FFF9F2;
+      border: 1.5px solid #F3CEAD;
+      border-radius: 12px;
     }
-    .item-title-link:hover {
-      color: #D45B12;
-      border-bottom: 1.5px solid #D45B12;
+    /* 左側の丸アイコン */
+/* チャット風の吹き出しデザイン */
+    .item-hook {
+      position: relative;
+      margin-top: 0.45rem;
+      margin-left: 52px;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.8rem;
+      line-height: 1.48;
+      color: var(--choco-brown);
+      background: #FFF9F2;
+      border: 1.5px solid #F3CEAD;
+      border-radius: 12px;
     }
-    .item-ext-mark {
-      font-size: 0.72rem;
+    /* 左側のアイコン（サイズアップ・背景＆枠なし） */
+    .item-hook::before {
+      content: "";
+      position: absolute;
+      left: -52px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 42px;
+      height: 42px;
+      background: url("rio-icon.png") center/contain no-repeat;
+    }
+    /* 吹き出しの左向きシッポ */
+    .item-hook::after {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 50%;
+      width: 9px;
+      height: 9px;
+      background: #FFF9F2;
+      border-left: 1.5px solid #F3CEAD;
+      border-bottom: 1.5px solid #F3CEAD;
+      transform: translateY(-50%) rotate(45deg);
+    }
+    .item-note-sub {
+      font-size: 0.74rem;
       color: var(--muted-text);
-      margin-left: 0.25rem;
-      font-weight: normal;
+      margin-left: 52px;
+      margin-top: 0.25rem;
     }
     .item-memo { font-size: 0.82rem; color: var(--muted-text); width: 100%; }
     .time-link {
-      flex-shrink: 0; font-size: 0.8rem; text-decoration: none; padding: 0.3rem 0.8rem;
-      border-radius: 999px; background: #FFF4EB; color: #D45B12; font-weight: bold;
-      border: 1.5px solid #FFD2B3; white-space: nowrap; transition: all 0.12s;
+      flex-shrink: 0; font-size: 0.8rem; text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 999px;
+      background: #FFF4EB; color: #D45B12; font-weight: bold; border: 1.5px solid #FFD2B3; white-space: nowrap; transition: all 0.12s;
     }
     .time-link:hover { background: var(--done-orange); color: #fff; border-color: var(--done-orange); }
 
     footer { text-align: center; padding: 1.5rem 1rem 4.5rem; font-size: 0.78rem; color: var(--muted-text); white-space: pre-line; }
 
-    /* ==========================================
-       📩 右下フローティング連絡ボタン＆モーダル
-       ========================================== */
+    /* 連絡ボタン＆モーダル */
     .contact-fab {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      z-index: 300;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      background: rgba(255, 253, 249, 0.92);
-      backdrop-filter: blur(6px);
-      color: var(--choco-brown);
-      border: 1.5px solid #D9CEC2;
-      border-radius: 999px;
-      padding: 0.48rem 0.95rem;
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: bold;
-      cursor: pointer;
-      box-shadow: 0 3px 12px rgba(90, 56, 38, 0.14);
-      opacity: 0.88;
-      transition: all 0.15s;
-      -webkit-tap-highlight-color: transparent;
+      position: fixed; right: 16px; bottom: 16px; z-index: 300;
+      display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(255, 253, 249, 0.92);
+      backdrop-filter: blur(6px); color: var(--choco-brown); border: 1.5px solid #D9CEC2; border-radius: 999px;
+      padding: 0.48rem 0.95rem; font-family: inherit; font-size: 0.78rem; font-weight: bold; cursor: pointer;
+      box-shadow: 0 3px 12px rgba(90, 56, 38, 0.14); opacity: 0.88; transition: all 0.15s; -webkit-tap-highlight-color: transparent;
     }
-    .contact-fab:hover {
-      opacity: 1;
-      border-color: var(--done-orange);
-      transform: translateY(-2px);
-      box-shadow: 0 5px 16px rgba(90, 56, 38, 0.2);
-    }
-    @media (max-width: 640px) {
-      .contact-fab { right: 12px; bottom: 12px; padding: 0.42rem 0.78rem; font-size: 0.72rem; }
-    }
-
+    .contact-fab:hover { opacity: 1; border-color: var(--done-orange); transform: translateY(-2px); box-shadow: 0 5px 16px rgba(90, 56, 38, 0.2); }
     .contact-modal-bg {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      background: rgba(58, 36, 24, 0.55);
-      backdrop-filter: blur(3px);
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
+      display: none; position: fixed; inset: 0; z-index: 1000;
+      background: rgba(58, 36, 24, 0.55); backdrop-filter: blur(3px); align-items: center; justify-content: center; padding: 1rem;
     }
     .contact-modal-bg.open { display: flex; }
     .contact-modal {
-      background: #FFFDF9;
-      border: 2px solid var(--border-soft);
-      border-radius: 18px;
-      width: min(580px, 100%);
-      max-height: 88vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+      background: #FFFDF9; border: 2px solid var(--border-soft); border-radius: 18px; width: min(580px, 100%);
+      max-height: 88vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
     }
-    .contact-modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.9rem 1.2rem;
-      border-bottom: 1.5px solid var(--border-soft);
-      background: #FAF6F0;
-    }
+    .contact-modal-head { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 1.2rem; border-bottom: 1.5px solid var(--border-soft); background: #FAF6F0; }
     .contact-modal-head h3 { margin: 0; font-size: 1.05rem; }
-    .modal-close-btn {
-      border: none;
-      background: #EFEAE4;
-      color: var(--choco-brown);
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      font-size: 1rem;
-      font-weight: bold;
-      cursor: pointer;
-    }
+    .modal-close-btn { border: none; background: #EFEAE4; color: var(--choco-brown); width: 30px; height: 30px; border-radius: 50%; font-size: 1rem; font-weight: bold; cursor: pointer; }
     .modal-close-btn:hover { background: #E2D8CE; }
-    .contact-modal-body {
-      padding: 1rem 1.2rem 1.2rem;
-      overflow-y: auto;
-      font-size: 0.88rem;
-    }
-    .contact-iframe {
-      width: 100%;
-      height: 430px;
-      border: 1px solid var(--border-soft);
-      border-radius: 10px;
-      background: #fff;
-    }
+    .contact-modal-body { padding: 1rem 1.2rem 1.2rem; overflow-y: auto; font-size: 0.88rem; }
+    .contact-iframe { width: 100%; height: 430px; border: 1px solid var(--border-soft); border-radius: 10px; background: #fff; }
 
-    /* ==========================================
-       スマホ・タブレット最適化レスポンシブ
-       ========================================== */
-    @media (max-width: 820px) {
-      .roulette-layout { flex-direction: column; gap: 1.3rem; }
-      .wheel-stage { max-width: 340px; }
-    }
-
+    /* スマホ・タブレット最適化 */
+    @media (max-width: 820px) { .roulette-layout { flex-direction: column; gap: 1.3rem; } .wheel-stage { max-width: 340px; } }
     @media (max-width: 780px) {
       .profile-wrap { flex-direction: column; gap: 1rem; }
       .profile-illust-box { width: 100%; }
@@ -876,7 +486,6 @@
       .step-arrow { transform: rotate(90deg); font-size: 0.85rem; padding: 0; }
       .cat-stats-grid { grid-template-columns: repeat(2, 1fr); }
     }
-
     @media (max-width: 640px) {
       header { padding: 3.8rem 0.8rem 3.4rem; }
       header.is-compact { padding: 1.25rem 0.8rem; }
@@ -888,7 +497,6 @@
 
       main { padding: 1rem 0.6rem 3rem; }
       .status-pill { font-size: 0.7rem; padding: 0.2rem 0.6rem; }
-
       .card { padding: 1rem 0.85rem; margin-bottom: 1rem; border-radius: 14px; scroll-margin-top: 56px; }
       h2 { font-size: 1.1rem; flex-direction: column; align-items: flex-start; gap: 0.3rem; }
       .profile-name { font-size: 1.55rem; }
@@ -905,10 +513,7 @@
 
       .map-scroll { padding: 2px 0 4px; }
       .japan-map { grid-template-rows: repeat(11, 28px); gap: 2px; }
-      .pref-tile {
-        font-size: 8.5px; border-radius: 4px; padding: 1px;
-        line-height: 1.05; word-break: break-all;
-      }
+      .pref-tile { font-size: 8.5px; border-radius: 4px; padding: 1px; line-height: 1.05; word-break: break-all; }
 
       .ep-grid { grid-template-columns: repeat(2, 1fr); gap: 0.45rem; }
       .ep-card { padding: 0.6rem 0.65rem; }
@@ -926,11 +531,15 @@
       .stats-panel { padding: 0.75rem; }
       .cat-stat-card { padding: 0.4rem 0.5rem; }
       .cat-stat-top { font-size: 0.72rem; }
+      .scene-chip { font-size: 0.73rem; padding: 0.28rem 0.64rem; }
 
       .item-row { flex-direction: column; align-items: stretch; gap: 0.45rem; padding: 0.7rem 0.8rem; }
       .item-main { width: 100%; }
       .item-right { width: 100%; justify-content: flex-end; flex-wrap: wrap; gap: 0.4rem; }
+      .contact-fab { right: 12px; bottom: 12px; padding: 0.42rem 0.78rem; font-size: 0.72rem; }
     }
+#sceneFilterWrap { display: none !important; }
+.rank-badge { display: none !important; }.rank-badge { display: none !important; }
   </style>
 </head>
 <body>
@@ -952,13 +561,10 @@
   </nav>
 
   <main>
-    <!-- サイト概要・最新状況・3ステップ図解 -->
     <section class="card intro-card">
       <h2><span>🍴 このサイトについて</span></h2>
       <p id="siteSubtitle" class="intro-text"></p>
-
       <div id="statusPills" class="status-pill-row"></div>
-
       <div class="steps-section">
         <div class="steps-heading">📖 企画の流れ（毎月開催！）</div>
         <div class="steps-grid">
@@ -983,7 +589,6 @@
       </div>
     </section>
 
-    <!-- PROFILE -->
     <section id="sec-profile" class="card profile-card">
       <h2><span>✨ PROFILE</span></h2>
       <div class="profile-wrap">
@@ -1011,23 +616,18 @@
       </div>
     </section>
 
-    <!-- 旅の記録 -->
     <section id="sec-map" class="card">
       <h2>
         <span>📍 47都道府県 旅の記録</span>
         <span id="progressCount" style="font-size:0.9rem; color:var(--choco-brown);">読み込み中...</span>
       </h2>
-
-      <div class="progress-wrap">
-        <div class="progress-bar-bg"><div id="progressBar" class="progress-bar-fill"></div></div>
-      </div>
-
+      <div class="progress-wrap"><div class="progress-bar-bg"><div id="progressBar" class="progress-bar-fill"></div></div></div>
       <div id="areaProgress" class="area-grid"></div>
 
       <div class="map-controls">
         <div class="view-tabs" style="margin-bottom:0;">
-          <button id="tabMap" class="tab-btn active" onclick="switchView('map')">🗺️ 日本地図から探す</button>
-          <button id="tabOrder" class="tab-btn" onclick="switchView('order')">📅 開催順（第1回〜）</button>
+          <button id="tabMap" class="tab-btn active" onclick="switchView('map')">🗺️ 日本地図</button>
+          <button id="tabOrder" class="tab-btn" onclick="switchView('order')">📅 開催順</button>
         </div>
         <a id="playlistBtn" class="playlist-btn" href="#" target="_blank" rel="noopener">▶ 再生リストで第1回から順番に観る</a>
       </div>
@@ -1039,56 +639,40 @@
           <span><i class="dot" style="background:var(--unvisited)"></i> 未制覇</span>
           <span style="color:var(--muted-text);">※タップすると動画＆商品が開きます</span>
         </div>
-        <div class="map-scroll">
-          <div id="japanMap" class="japan-map"></div>
-        </div>
+        <div class="map-scroll"><div id="japanMap" class="japan-map"></div></div>
       </div>
 
-      <div id="viewOrder" style="display:none;">
-        <div id="episodeList" class="ep-grid"></div>
-      </div>
+      <div id="viewOrder" style="display:none;"><div id="episodeList" class="ep-grid"></div></div>
 
       <div id="prefDetail" class="detail-box"></div>
     </section>
 
-    <!-- 2段階模擬ルーレット -->
     <section id="sec-roulette" class="card roulette-card">
       <h2>
         <span>🎯 次はどこになる？ルーレットシミュレーション</span>
         <button id="soundToggleBtn" class="tool-btn active" onclick="toggleSound()">🔊 効果音 ON</button>
       </h2>
-
       <div class="roulette-layout">
         <div class="wheel-stage">
           <div class="wheel-pointer"></div>
           <canvas id="rouletteCanvas" width="560" height="560"></canvas>
           <div class="wheel-center-cap">🍴</div>
         </div>
-
         <div class="roulette-panel">
           <div id="rouletteStepper" class="roulette-stepper"></div>
-
           <div class="roulette-status-box">
             <div id="rouletteCountText" class="roulette-count">対象：--</div>
             <div id="roulettePoolPreview" class="roulette-pool-preview"></div>
-            <div style="font-size:0.76rem; color:var(--muted-text); margin-top:0.35rem;">
-              ※まだ食べていない県から「次はどこになるかな？」と予想して遊べる非公式の模擬ルーレットです。
-            </div>
-            <label class="roulette-option-row">
-              <input type="checkbox" id="includeNextCheck" onchange="resetRouletteTargets()" />
-              <span>次回予定（選定済みの県）も候補に含める</span>
-            </label>
+            <div style="font-size:0.76rem; color:var(--muted-text); margin-top:0.35rem;">※まだ食べていない県から「次はどこになるかな？」と予想して遊べる非公式の模擬ルーレットです。</div>
+            <label class="roulette-option-row"><input type="checkbox" id="includeNextCheck" onchange="resetRouletteTargets()" /><span>次回予定（選定済みの県）も候補に含める</span></label>
           </div>
-
           <button id="spinBtn" class="spin-btn" onclick="spinRoulette()">🎯 ステップ1：地方ルーレットを回す！</button>
-
           <div id="rouletteResult" class="roulette-result">
             <div id="resultSub" class="result-sub"></div>
             <div id="resultPrefName" class="result-pref">--</div>
             <div id="resultHint" class="result-hint"></div>
             <div id="resultActions" class="result-actions"></div>
           </div>
-
           <details class="target-editor">
             <summary>⚙️ 対象の県を個別に調整する</summary>
             <div style="margin-top:0.5rem; display:flex; gap:0.4rem;">
@@ -1101,18 +685,15 @@
       </div>
     </section>
 
-    <!-- 食べたもの検索 -->
     <section id="sec-search" class="card">
       <h2>
         <span>🍽️ 食べたもの検索</span>
         <span id="hitCount" style="font-size:0.88rem; font-weight:normal; color:var(--muted-text);"></span>
       </h2>
-
       <div class="filters">
         <input type="text" id="searchInput" placeholder="🔍 商品名・県名・回数で検索（例：チーズ、第10回）" />
         <select id="prefSelect"><option value="">すべての都道府県（開催順）</option></select>
       </div>
-
       <div id="statsPanel" class="stats-panel" style="display:none;">
         <div class="stats-header">
           <span class="stats-title">📊 ジャンル別の内訳（タップで絞り込みできます）</span>
@@ -1121,20 +702,18 @@
         <div id="stackBar" class="stack-bar"></div>
         <div id="catStatsGrid" class="cat-stats-grid"></div>
       </div>
-
-      <div id="souvenirList" class="souvenir-list">
-        <p style="padding:1rem; margin:0; color:var(--muted-text);">データを読み込み中です...</p>
+      <div id="sceneFilterWrap" class="scene-filter-wrap" style="display:none;">
+        <div class="scene-filter-title">✨ 注目・シーン別で探す</div>
+        <div id="sceneChips" class="scene-chips"></div>
       </div>
+      <div id="reviewDisclaimerMain" class="review-disclaimer" style="display:none;">💬 配信内の実食時の感想をもとに要約しています。</div>
+      <div id="souvenirList" class="souvenir-list"><p style="padding:1rem; margin:0; color:var(--muted-text);">データを読み込み中です...</p></div>
     </section>
   </main>
 
   <div id="confettiLayer" class="confetti-layer"></div>
 
-<!-- 右下フローティング連絡ボタン＆ポップアップ -->
-  <button type="button" class="contact-fab" onclick="openContactModal()" aria-label="誤情報・お問い合わせ">
-    <span>📩</span><span>誤情報・ご連絡</span>
-  </button>
-
+  <button type="button" class="contact-fab" onclick="openContactModal()" aria-label="誤情報・お問い合わせ"><span>📩</span><span>誤情報・ご連絡</span></button>
   <div id="contactModalBg" class="contact-modal-bg" onclick="if(event.target===this) closeContactModal()">
     <div class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
       <div class="contact-modal-head">
@@ -1147,7 +726,7 @@
 
   <footer id="siteFooter"></footer>
 
-  <script src="data.js"></script>
+  <script src="data.js?v=6"></script>
   <script>
     const PREFS = [
       { id:"hokkaido", name:"北海道", c:12, r:1, w:3, h:2 },
@@ -1197,34 +776,66 @@
       "調味料・ご飯のお供": { icon: "🧂", cls: "cat-seasoning", color: "#7D523A", bg: "#F4ECE4" }
     };
 
-    // 旧タグ名がスプレッドシートに残っていても新タグに自動変換
+    const SCENE_FILTERS = [
+      { id: "",              label: "すべて表示",       cls: "" },
+      { id: "pick",          label: "🌟 推し枠",        cls: "t-pick" },
+      { id: "お土産",        label: "🎁 お土産向き",     cls: "t-scene" },
+      { id: "晩酌・おつまみ", label: "🍶 晩酌・おつまみ", cls: "t-scene" },
+      { id: "日常・料理",     label: "🍳 日常・調味料",  cls: "t-scene" },
+      { id: "spicy",         label: "🌶️ 辛さあり",       cls: "t-spicy" },
+      { id: "quirky",        label: "✨ ギャップ・珍味", cls: "t-quirky" },
+      { id: "caution",       label: "⚡ 好み分かれ",     cls: "t-caution" }
+    ];
+
+    function secToHms(sec) {
+      const sNum = Math.max(0, Math.floor(Number(sec) || 0));
+      const h = Math.floor(sNum / 3600), m = Math.floor((sNum % 3600) / 60), s = sNum % 60;
+      const pad = n => String(n).padStart(2, "0");
+      return h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${m}:${pad(s)}`;
+    }
     function normalizeCategory(rawCat, itemName) {
       const c = (rawCat || "").trim();
-      if (c === "スイーツ" || c === "スナック・塩菓子" || c === "スナック") {
-        return "スイーツ・スナック";
-      }
-      if (c === "麺・ご飯・スープ") {
-        if (/(スープ|汁|いちご煮)/.test(itemName)) return "スープ";
-        return "麺・ごはん";
-      }
+      if (c === "スイーツ" || c === "スナック・塩菓子" || c === "スナック") return "スイーツ・スナック";
+      if (c === "麺・ご飯・スープ") return /(スープ|汁|いちご煮)/.test(itemName) ? "スープ" : "麺・ごはん";
       return c;
     }
-
-    function esc(str) {
-      return String(str || "").replace(/[&<>"']/g, m => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[m]));
+    function normalizeRankTag(raw) {
+      const v = String(raw || "").trim().toLowerCase();
+      if (["pick", "scene", "spicy", "quirky", "caution"].includes(v)) return v;
+      if (v.includes("推し")) return "pick";
+      if (v.includes("シーン")) return "scene";
+      if (v.includes("辛")) return "spicy";
+      if (v.includes("ギャップ") || v.includes("珍味")) return "quirky";
+      if (v.includes("好み") || v.includes("注意")) return "caution";
+      return "";
     }
-
-    function normPref(name) {
-      name = (name || "").trim();
-      if (name === "北海道") return "北海道";
-      return name.replace(/[都府県]$/, "");
+    function esc(str) { return String(str || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m])); }
+    function normPref(name) { name = (name || "").trim(); return name === "北海道" ? "北海道" : name.replace(/[都府県]$/, ""); }
+    function normItemKey(str) {
+      return String(str || "").normalize("NFKC").toLowerCase()
+        .replace(/[\u30a1-\u30f6]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+        .replace(/外郎/g, "ういろう").replace(/玉子焼/g, "たまごやき").replace(/卵焼き/g, "たまごやき")
+        .replace(/出し巻き/g, "だしまき").replace(/醤油/g, "しょうゆ").replace(/食べる/g, "たべる")
+        .replace(/落花生/g, "らっかせい").replace(/ピーナツ/g, "ぴーなつ").replace(/ピーナッツ/g, "ぴーなつ")
+        .replace(/なごみみるく/g, "なごみるく").replace(/[\s・\-ー（）()「」『』【】、。!！?？]/g, "");
     }
-
+    function findItemReview(pref, itemName) {
+      if (typeof REVIEW_DATA === "undefined") return null;
+      const candidates = REVIEW_DATA.filter(r => r.pref === pref), target = normItemKey(itemName);
+      if (!target) return null;
+      for (const r of candidates) {
+        if ([r.title, ...(r.aliases || [])].map(normItemKey).includes(target)) return r;
+      }
+      let best = null, bestLen = 0;
+      for (const r of candidates) {
+        for (const k of [r.title, ...(r.aliases || [])].map(normItemKey).filter(k => k.length >= 2)) {
+          if ((target.includes(k) || k.includes(target)) && k.length > bestLen) { best = r; bestLen = k.length; }
+        }
+      }
+      return best;
+    }
     function parseCSV(text) {
-      const rows = [];
-      let row = [], col = "", inQuotes = false;
+      const rows = []; let row = [], col = "", inQuotes = false;
       for (let i = 0; i < text.length; i++) {
         const ch = text[i], next = text[i + 1];
         if (inQuotes) {
@@ -1246,64 +857,29 @@
     let jsonpSeq = 0;
     function extractSheetInfo(rawUrl) {
       if (!rawUrl) return null;
-      const trimmed = rawUrl.trim();
-      const idMatch = trimmed.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+      const idMatch = rawUrl.trim().match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
       if (!idMatch || idMatch[1] === "e") return null;
-      const gidMatch = trimmed.match(/gid=(\d+)/);
+      const gidMatch = rawUrl.trim().match(/gid=(\d+)/);
       return { id: idMatch[1], gid: gidMatch ? gidMatch[1] : "0" };
     }
-
     function loadSheetViaJsonp(rawUrl) {
       return new Promise((resolve, reject) => {
         const info = extractSheetInfo(rawUrl);
-        if (!info) {
-          reject(new Error("スプレッドシートの共有URL（/spreadsheets/d/ID/...）を指定してください。"));
-          return;
-        }
-        const cbName = `__gsheet_cb_${++jsonpSeq}`;
-        const script = document.createElement("script");
+        if (!info) { reject(new Error("スプレッドシートの共有URLを指定してください。")); return; }
+        const cbName = `__gsheet_cb_${++jsonpSeq}`, script = document.createElement("script");
         let finished = false;
-
-        const cleanup = () => {
-          delete window[cbName];
-          if (script.parentNode) script.parentNode.removeChild(script);
-        };
-
-        const timer = setTimeout(() => {
-          if (finished) return;
-          finished = true;
-          cleanup();
-          reject(new Error("読み込みタイムアウト：共有設定が『リンクを知っている全員（閲覧者）』になっているか確認してください。"));
-        }, 8000);
-
+        const cleanup = () => { delete window[cbName]; if (script.parentNode) script.parentNode.removeChild(script); };
+        const timer = setTimeout(() => { if (!finished) { finished = true; cleanup(); reject(new Error("読み込みタイムアウト")); } }, 8000);
         window[cbName] = (data) => {
-          if (finished) return;
-          finished = true;
-          clearTimeout(timer);
-          cleanup();
-          if (!data || data.status === "error" || !data.table || !data.table.rows) {
-            reject(new Error("データ取得エラー：共有設定をご確認ください。"));
-            return;
-          }
-          const rows = data.table.rows.map(r =>
-            (r.c || []).map(cell => (cell && cell.v !== null && cell.v !== undefined) ? String(cell.v) : "")
-          );
-          resolve(rows);
+          if (finished) return; finished = true; clearTimeout(timer); cleanup();
+          if (!data || data.status === "error" || !data.table || !data.table.rows) { reject(new Error("データ取得エラー")); return; }
+          resolve(data.table.rows.map(r => (r.c || []).map(cell => (cell && cell.v !== null && cell.v !== undefined) ? String(cell.v) : "")));
         };
-
-        script.onerror = () => {
-          if (finished) return;
-          finished = true;
-          clearTimeout(timer);
-          cleanup();
-          reject(new Error("スクリプト読み込みエラー"));
-        };
-
+        script.onerror = () => { if (!finished) { finished = true; clearTimeout(timer); cleanup(); reject(new Error("スクリプト読込エラー")); } };
         script.src = `https://docs.google.com/spreadsheets/d/${info.id}/gviz/tq?tqx=out:json;responseHandler:${cbName}&gid=${info.gid}&headers=0`;
         document.body.appendChild(script);
       });
     }
-
     function parseYouTube(urlStr) {
       if (!urlStr) return { videoId: "", timeLabel: "", thumb: "", baseUrl: "" };
       try {
@@ -1311,26 +887,11 @@
         let videoId = u.searchParams.get("v") || "";
         if (!videoId && u.hostname.includes("youtu.be")) videoId = u.pathname.replace("/", "");
         if (!videoId && u.pathname.includes("/live/")) videoId = u.pathname.split("/live/")[1].split("/")[0];
-        const tRaw = u.searchParams.get("t") || "";
-        const sec = parseInt(tRaw.replace(/\D/g, ""), 10);
-        let timeLabel = "";
-        if (!isNaN(sec) && sec > 0) {
-          const h = Math.floor(sec / 3600);
-          const m = Math.floor((sec % 3600) / 60);
-          const s = sec % 60;
-          const pad = n => String(n).padStart(2, "0");
-          timeLabel = h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${m}:${pad(s)}`;
-        }
+        const sec = parseInt((u.searchParams.get("t") || "").replace(/\D/g, ""), 10);
+        const timeLabel = (!isNaN(sec) && sec > 0) ? secToHms(sec) : "";
         const pl = SITE_CONFIG.playlistId ? `&list=${SITE_CONFIG.playlistId}` : "";
-        return {
-          videoId,
-          timeLabel,
-          thumb: videoId ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg` : "",
-          baseUrl: videoId ? `https://www.youtube.com/watch?v=${videoId}${pl}` : urlStr
-        };
-      } catch {
-        return { videoId: "", timeLabel: "", thumb: "", baseUrl: urlStr };
-      }
+        return { videoId, timeLabel, thumb: videoId ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg` : "", baseUrl: videoId ? `https://www.youtube.com/watch?v=${videoId}${pl}` : urlStr };
+      } catch { return { videoId: "", timeLabel: "", thumb: "", baseUrl: urlStr }; }
     }
 
     function renderProfile() {
@@ -1338,543 +899,283 @@
       document.getElementById("profName").textContent = PROFILE_CONFIG.name || "";
       document.getElementById("profRuby").textContent = PROFILE_CONFIG.ruby || "";
       const capEl = document.getElementById("illustCaption");
-      if (PROFILE_CONFIG.illustCaption) {
-        capEl.textContent = PROFILE_CONFIG.illustCaption;
-      } else {
-        capEl.style.display = "none";
-      }
-      document.getElementById("profTags").innerHTML =
-        (PROFILE_CONFIG.tags || []).map(t => `<span class="profile-tag"># ${esc(t)}</span>`).join("");
+      if (PROFILE_CONFIG.illustCaption) capEl.textContent = PROFILE_CONFIG.illustCaption; else capEl.style.display = "none";
+      document.getElementById("profTags").innerHTML = (PROFILE_CONFIG.tags || []).map(t => `<span class="profile-tag"># ${esc(t)}</span>`).join("");
 
       const lines = (PROFILE_CONFIG.bio || "").split(/\r?\n/).map(l => l.trim()).filter(Boolean);
-      const specs = [];
-      const leads = [];
-      let quote = "";
-      let closing = "";
-
+      const specs = [], leads = []; let quote = "", closing = "";
       lines.forEach((line, i) => {
         const specMatch = line.match(/^([^：:]{1,12})[：:]\s*(.+)$/);
-        if (i === 0 && /^「.+」$/.test(line)) {
-          quote = line;
-        } else if (i === lines.length - 1 && /^「.+」$/.test(line)) {
-          closing = line.replace(/^「|」$/g, "");
-        } else if (specMatch) {
-          const label = specMatch[1].trim();
-          const text = specMatch[2].trim();
+        if (i === 0 && /^「.+」$/.test(line)) quote = line;
+        else if (i === lines.length - 1 && /^「.+」$/.test(line)) closing = line.replace(/^「|」$/g, "");
+        else if (specMatch) {
+          const label = specMatch[1].trim(), text = specMatch[2].trim();
           let icon = "📌";
           if (label.includes("夢") || label.includes("モットー")) icon = "🌟";
           else if (label.includes("配信")) icon = "🎙️";
           else if (label.includes("企画")) icon = "🗺️";
           specs.push({ icon, label, text });
-        } else {
-          leads.push(line);
-        }
+        } else leads.push(line);
       });
-
-      const quoteEl = document.getElementById("profQuote");
-      if (quote) {
-        quoteEl.textContent = quote;
-        quoteEl.style.display = "inline-block";
-      }
-
+      if (quote) { const q = document.getElementById("profQuote"); q.textContent = quote; q.style.display = "inline-block"; }
       const leadEl = document.getElementById("profLead");
-      if (leads.length > 0) {
-        leadEl.textContent = leads.join(" ");
-        leadEl.style.display = "block";
-      } else if (PROFILE_CONFIG.catchcopy) {
-        leadEl.textContent = PROFILE_CONFIG.catchcopy;
-        leadEl.style.display = "block";
-      }
-
-      const specsEl = document.getElementById("profSpecs");
+      if (leads.length > 0) { leadEl.textContent = leads.join(" "); leadEl.style.display = "block"; }
+      else if (PROFILE_CONFIG.catchcopy) { leadEl.textContent = PROFILE_CONFIG.catchcopy; leadEl.style.display = "block"; }
       if (specs.length > 0) {
-        specsEl.innerHTML = specs.map(s => `
-          <div class="prof-spec-item">
-            <span class="prof-spec-label">${s.icon} ${esc(s.label)}</span>
-            <span class="prof-spec-text">${esc(s.text)}</span>
-          </div>
-        `).join("");
+        const specsEl = document.getElementById("profSpecs");
+        specsEl.innerHTML = specs.map(s => `<div class="prof-spec-item"><span class="prof-spec-label">${s.icon} ${esc(s.label)}</span><span class="prof-spec-text">${esc(s.text)}</span></div>`).join("");
         specsEl.style.display = "flex";
       }
-
-      const closingEl = document.getElementById("profClosing");
-      if (closing) {
-        closingEl.textContent = `☕ ${closing}`;
-        closingEl.style.display = "block";
-      }
+      if (closing) { const cEl = document.getElementById("profClosing"); cEl.textContent = `☕ ${closing}`; cEl.style.display = "block"; }
     }
 
     const sections = ["sec-top", "sec-profile", "sec-map", "sec-roulette", "sec-search"];
     const siteHeader = document.getElementById("sec-top");
     let isHeaderCompact = false;
-
     window.addEventListener("scroll", () => {
-      const y = window.scrollY;
-      const shrinkAt = window.innerWidth <= 640 ? 150 : 240;
-      if (!isHeaderCompact && y > shrinkAt) {
-        isHeaderCompact = true;
-        siteHeader.classList.add("is-compact");
-      } else if (isHeaderCompact && y < 15) {
-        isHeaderCompact = false;
-        siteHeader.classList.remove("is-compact");
-      }
-
+      const y = window.scrollY, shrinkAt = window.innerWidth <= 640 ? 150 : 240;
+      if (!isHeaderCompact && y > shrinkAt) { isHeaderCompact = true; siteHeader.classList.add("is-compact"); }
+      else if (isHeaderCompact && y < 15) { isHeaderCompact = false; siteHeader.classList.remove("is-compact"); }
       let current = "sec-top";
-      sections.forEach(id => {
-        const el = document.getElementById(id);
-        if (el && el.getBoundingClientRect().top <= 140) current = id;
-      });
-      document.querySelectorAll(".sticky-nav .nav-link").forEach(a => {
-        a.classList.toggle("active", a.getAttribute("href") === `#${current}`);
-      });
+      sections.forEach(id => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 140) current = id; });
+      document.querySelectorAll(".sticky-nav .nav-link").forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${current}`));
     }, { passive: true });
 
     function switchView(mode) {
-      document.getElementById("viewMap").style.display = mode === "map" ? "block" : "none";
+      document.getElementById("viewMap").style.display   = mode === "map"   ? "block" : "none";
       document.getElementById("viewOrder").style.display = mode === "order" ? "block" : "none";
       document.getElementById("tabMap").classList.toggle("active", mode === "map");
       document.getElementById("tabOrder").classList.toggle("active", mode === "order");
     }
 
-    let items = [];
-    let prefMap = {};
-    let epByPref = {};
-    let episodeList = [];
-    let selectedCat = "";
-    let catCounts = {};
-    let catList = [];
+    let items = [], prefMap = {}, epByPref = {}, episodeList = [];
+    let selectedCat = "", selectedSceneFilter = "", catCounts = {}, catList = [];
 
     function selectPref(prefName) {
-      document.querySelectorAll("[data-pref]").forEach(el => {
-        el.classList.toggle("selected", el.dataset.pref === prefName);
-      });
-
-      const detailEl = document.getElementById("prefDetail");
-      detailEl.classList.add("active");
-
-      const list = prefMap[prefName] || [];
-      const ep = epByPref[prefName];
+      document.querySelectorAll("[data-pref]").forEach(el => el.classList.toggle("selected", el.dataset.pref === prefName));
+      const detailEl = document.getElementById("prefDetail"); detailEl.classList.add("active");
+      const list = prefMap[prefName] || [], ep = epByPref[prefName];
       const status = list.length > 0 ? "done" : (ep && ep.status === "next" ? "next" : "none");
-
       if (status === "none") {
-        detailEl.innerHTML = `
-          <div class="detail-header"><h3>${esc(prefName)}</h3><span class="badge" style="background:#B8AEA4;">未制覇</span></div>
-          <p style="margin:0;">まだルーレットで選ばれていません！今後の配信をお楽しみに✨</p>
-        `;
+        detailEl.innerHTML = `<div class="detail-header"><h3>${esc(prefName)}</h3><span class="badge" style="background:#B8AEA4;">未制覇</span></div><p style="margin:0;">まだルーレットで選ばれていません！今後の配信をお楽しみに✨</p>`;
         return;
       }
-
       const badgeColor = status === "done" ? "var(--done-orange)" : "var(--next-pink)";
       const badgeText = status === "done" ? `第${ep ? ep.no : "?"}回 制覇済み（${list.length}品）` : `第${ep ? ep.no : "?"}回 次回予定`;
-
       const selectYt = ep && ep.selectUrl ? parseYouTube(ep.selectUrl) : null;
       const reviewUrl = (ep && ep.reviewUrl) || (list[0] ? list[0].baseUrl : "");
       const reviewYt = reviewUrl ? parseYouTube(reviewUrl) : null;
 
       let videosHtml = `<div class="episode-videos">`;
-      if (selectYt && selectYt.baseUrl) {
-        videosHtml += `
-          <a class="ep-video-card" href="${esc(selectYt.baseUrl)}" target="_blank" rel="noopener">
-            <div class="ep-thumb-wrap">
-              <img src="${esc(selectYt.thumb)}" alt="見つけよう サムネイル" />
-              <span class="ep-play-badge">▶ YouTubeで観る</span>
-            </div>
-            <div class="ep-video-info">
-              <span class="ep-video-step">① お土産選び</span>
-              <div class="ep-video-title">美味しいもの見つけよう〜${esc(prefName)}編〜</div>
-            </div>
-          </a>`;
-      }
-      if (reviewYt && reviewYt.baseUrl) {
-        videosHtml += `
-          <a class="ep-video-card" href="${esc(reviewYt.baseUrl)}" target="_blank" rel="noopener">
-            <div class="ep-thumb-wrap">
-              <img src="${esc(reviewYt.thumb)}" alt="食べよう サムネイル" />
-              <span class="ep-play-badge">▶ YouTubeで観る</span>
-            </div>
-            <div class="ep-video-info">
-              <span class="ep-video-step eat">② 実食レポ</span>
-              <div class="ep-video-title">美味しいもの食べよう〜${esc(prefName)}編〜</div>
-            </div>
-          </a>`;
-      }
+      if (selectYt && selectYt.baseUrl) videosHtml += `<a class="ep-video-card" href="${esc(selectYt.baseUrl)}" target="_blank" rel="noopener"><div class="ep-thumb-wrap"><img src="${esc(selectYt.thumb)}" alt="見つけよう サムネイル" /><span class="ep-play-badge">▶ YouTubeで観る</span></div><div class="ep-video-info"><span class="ep-video-step">① お土産選び</span><div class="ep-video-title">美味しいもの見つけよう〜${esc(prefName)}編〜</div></div></a>`;
+      if (reviewYt && reviewYt.baseUrl) videosHtml += `<a class="ep-video-card" href="${esc(reviewYt.baseUrl)}" target="_blank" rel="noopener"><div class="ep-thumb-wrap"><img src="${esc(reviewYt.thumb)}" alt="食べよう サムネイル" /><span class="ep-play-badge">▶ YouTubeで観る</span></div><div class="ep-video-info"><span class="ep-video-step eat">② 実食レポ</span><div class="ep-video-title">美味しいもの食べよう〜${esc(prefName)}編〜</div></div></a>`;
       videosHtml += `</div>`;
 
+      const pickups = list.filter(i => i.review && (i.review.rankTag === "pick" || i.review.rankTag === "quirky")).slice(0, 4);
+      const hasReviews = list.some(i => i.review);
+      const pickupHtml = pickups.length > 0 ? `` : "";
+
       detailEl.innerHTML = `
-        <div class="detail-header">
-          <h3>${ep ? `第${ep.no}回 ` : ""}${esc(prefName)}編</h3>
-          <span class="badge" style="background:${badgeColor};">${badgeText}</span>
-        </div>
-        ${(selectYt || reviewYt) ? videosHtml : ""}
-        ${list.length > 0
-          ? `<div class="souvenir-list">${list.map(item => createItemRow(item, false)).join("")}</div>`
-          : `<p style="margin:0;">※お土産（食べよう）のデータは実食配信後に追加予定です！</p>`
-        }
+        <div class="detail-header"><h3>${ep ? `第${ep.no}回 ` : ""}${esc(prefName)}編</h3><span class="badge" style="background:${badgeColor};">${badgeText}</span></div>
+        ${(selectYt || reviewYt) ? videosHtml : ""}${pickupHtml}
+        ${list.length > 0 ? `${hasReviews ? `<div class="review-disclaimer">💬 配信内の感想をもとに要約しています。</div>` : ""}<div class="souvenir-list">${list.map(item => createItemRow(item, false)).join("")}</div>` : `<p style="margin:0;">※お土産（食べよう）のデータは実食配信後に追加予定です！</p>`}
       `;
     }
 
     function getProductLink(item) {
-      if (item.officialUrl && /^https?:\/\//i.test(item.officialUrl)) {
-        return { url: item.officialUrl, isOfficial: true };
-      }
+      if (item.officialUrl && /^https?:\/\//i.test(item.officialUrl)) return { url: item.officialUrl, isOfficial: true };
       const q = item.name.includes(item.pref) ? item.name : `${item.pref} ${item.name}`;
-      return {
-        url: `https://www.google.com/search?q=${encodeURIComponent(q)}`,
-        isOfficial: false
-      };
+      return { url: `https://www.google.com/search?q=${encodeURIComponent(q)}`, isOfficial: false };
     }
-
     function createItemRow(item, showPref = true) {
-      const meta = CAT_META[item.category] || { icon: "🍽️", cls: "" };
-      const hasTags = showPref || item.category;
-      const prodLink = getProductLink(item);
-      const linkTitle = prodLink.isOfficial
-        ? `${item.name} の公式サイトを開く`
-        : `「${item.pref} ${item.name}」をGoogleで検索`;
+      const meta = CAT_META[item.category] || { icon: "🍽️", cls: "" }, rev = item.review;
+      const rMeta = (rev && rev.rankTag && typeof REVIEW_META !== "undefined") ? REVIEW_META[rev.rankTag] : null;
+      const hasTags = showPref || item.category || rMeta, prodLink = getProductLink(item);
+      const linkTitle = prodLink.isOfficial ? `${item.name} の公式サイトを開く` : `「${item.pref} ${item.name}」をGoogleで検索`;
       return `
         <div class="item-row">
           <div class="item-main">
             <a class="item-title-link" href="${esc(prodLink.url)}" target="_blank" rel="noopener noreferrer" title="${esc(linkTitle)}">${esc(item.name)}<span class="item-ext-mark">🔍</span></a>
+            ${rev && rev.hook ? `<div class="item-hook">${esc(rev.hook)}</div>` : ""}
+            ${rev && rev.note ? `<div class="item-note-sub">💡 ${esc(rev.note)}</div>` : ""}
             ${item.memo ? `<span class="item-memo">${esc(item.memo)}</span>` : ""}
           </div>
           <div class="item-right">
-            ${hasTags ? `
-              <div class="item-tags">
-                ${showPref ? `<span class="tag pref">${item.epNo ? `第${item.epNo}回 ` : ""}${esc(item.pref)}</span>` : ""}
-                ${item.category ? `<span class="tag ${meta.cls}">${meta.icon} ${esc(item.category)}</span>` : ""}
-              </div>
-            ` : ""}
+            ${hasTags ? `<div class="item-tags">${showPref ? `<span class="tag pref">${item.epNo ? `第${item.epNo}回 ` : ""}${esc(item.pref)}</span>` : ""}${item.category ? `<span class="tag ${meta.cls}">${meta.icon} ${esc(item.category)}</span>` : ""}${rMeta ? `<span class="rank-badge ${rMeta.cls}">${rMeta.label}</span>` : ""}</div>` : ""}
             ${item.url ? `<a class="time-link" href="${esc(item.url)}" target="_blank" rel="noopener">▶ ${item.timeLabel ? esc(item.timeLabel) + "〜" : "視聴"}</a>` : ""}
           </div>
         </div>
       `;
     }
 
-    function setCat(cat) {
-      selectedCat = (selectedCat === cat && cat !== "") ? "" : cat;
-      renderStats();
-      renderAll();
+    function setCat(cat) { selectedCat = (selectedCat === cat && cat !== "") ? "" : cat; renderStats(); renderAll(); }
+    function setSceneFilter(id) { selectedSceneFilter = (selectedSceneFilter === id && id !== "") ? "" : id; renderSceneChips(); renderAll(); }
+    function renderSceneChips() {
+      const hasReviews = items.some(item => Boolean(item.review));
+      document.getElementById("sceneFilterWrap").style.display = hasReviews ? "block" : "none";
+      document.getElementById("reviewDisclaimerMain").style.display = hasReviews ? "block" : "none";
+      if (!hasReviews) return;
+      document.getElementById("sceneChips").innerHTML = SCENE_FILTERS.map(f => `<button class="scene-chip ${f.cls} ${selectedSceneFilter === f.id ? "active" : ""}" onclick="setSceneFilter('${esc(f.id)}')">${esc(f.label)}</button>`).join("");
     }
-
     function renderStats() {
-      const panel = document.getElementById("statsPanel");
-      const total = items.length;
-      if (total === 0 || catList.length === 0) {
-        panel.style.display = "none";
-        return;
-      }
+      const panel = document.getElementById("statsPanel"), total = items.length;
+      if (total === 0 || catList.length === 0) { panel.style.display = "none"; return; }
       panel.style.display = "block";
       document.getElementById("resetCatBtn").classList.toggle("active", selectedCat === "");
-
-      const stackEl = document.getElementById("stackBar");
-      const gridEl = document.getElementById("catStatsGrid");
-      let stackHtml = "";
-      let cardsHtml = "";
-
+      let stackHtml = "", cardsHtml = "";
       catList.forEach(c => {
-        const count = catCounts[c] || 0;
-        const pct = Math.round((count / total) * 100);
-        const exactPct = ((count / total) * 100).toFixed(1);
-        const meta = CAT_META[c] || { icon: "🏷️", cls: "", color: "#856E60", bg: "#FAF6F0" };
-        const isActive = selectedCat === c;
-
+        const count = catCounts[c] || 0, pct = Math.round((count / total) * 100), exactPct = ((count / total) * 100).toFixed(1);
+        const meta = CAT_META[c] || { icon: "🏷️", cls: "", color: "#856E60", bg: "#FAF6F0" }, isActive = selectedCat === c;
         stackHtml += `<div class="stack-seg" style="width:${exactPct}%; background:${meta.color};" title="${esc(c)}: ${count}品 (${pct}%)" onclick="setCat('${esc(c)}')"></div>`;
-        cardsHtml += `
-          <button class="cat-stat-card ${isActive ? "active" : ""}"
-                  style="${isActive ? `border-color:${meta.color}; background:${meta.bg};` : ""}"
-                  onclick="setCat('${esc(c)}')">
-            <div class="cat-stat-top">
-              <span class="cat-stat-name">${meta.icon} ${esc(c)}</span>
-              <span class="cat-stat-num">${count}品 (${pct}%)</span>
-            </div>
-            <div class="cat-mini-bar-bg">
-              <div class="cat-mini-bar-fill" style="width:${exactPct}%; background:${meta.color};"></div>
-            </div>
-          </button>
-        `;
+        cardsHtml += `<button class="cat-stat-card ${isActive ? "active" : ""}" style="${isActive ? `border-color:${meta.color}; background:${meta.bg};` : ""}" onclick="setCat('${esc(c)}')"><div class="cat-stat-top"><span class="cat-stat-name">${meta.icon} ${esc(c)}</span><span class="cat-stat-num">${count}品 (${pct}%)</span></div><div class="cat-mini-bar-bg"><div class="cat-mini-bar-fill" style="width:${exactPct}%; background:${meta.color};"></div></div></button>`;
       });
-
-      stackEl.innerHTML = stackHtml;
-      gridEl.innerHTML = cardsHtml;
+      document.getElementById("stackBar").innerHTML = stackHtml;
+      document.getElementById("catStatsGrid").innerHTML = cardsHtml;
     }
-
     function renderAreaProgress() {
-      const areaEl = document.getElementById("areaProgress");
-      areaEl.innerHTML = AREA_DEFS.map(area => {
-        const total = area.prefs.length;
-        const done = area.prefs.filter(p => prefMap[p] && prefMap[p].length > 0).length;
-        const isComp = done === total;
-        const cls = isComp ? "completed" : (done > 0 ? "has-progress" : "");
-        return `
-          <span class="area-badge ${cls}">
-            <span>${esc(area.name)}</span>
-            <span class="area-count">${isComp ? `${done}/${total} 制覇！🎉` : `${done}/${total}`}</span>
-          </span>
-        `;
+      document.getElementById("areaProgress").innerHTML = AREA_DEFS.map(area => {
+        const total = area.prefs.length, done = area.prefs.filter(p => prefMap[p] && prefMap[p].length > 0).length, isComp = done === total;
+        return `<span class="area-badge ${isComp ? "completed" : (done > 0 ? "has-progress" : "")}"><span>${esc(area.name)}</span><span>${isComp ? `${done}/${total} 制覇！🎉` : `${done}/${total}`}</span></span>`;
       }).join("");
     }
-
     function renderStatusPills() {
-      const pillEl = document.getElementById("statusPills");
-      let latestDone = null;
-      let latestNext = null;
-
+      let latestDone = null, latestNext = null;
       episodeList.forEach(ep => {
         const pName = normPref(ep.pref);
-        if (prefMap[pName] && prefMap[pName].length > 0) {
-          latestDone = { no: ep.no, pref: pName };
-        } else if (ep.selectUrl || ep.status === "next") {
-          latestNext = { no: ep.no, pref: pName };
-        }
+        if (prefMap[pName] && prefMap[pName].length > 0) latestDone = { no: ep.no, pref: pName };
+        else if (ep.selectUrl || ep.status === "next") latestNext = { no: ep.no, pref: pName };
       });
-
       let html = "";
-
       if (latestDone) {
         let epText = `第${latestDone.no}回 ${latestDone.pref}（食べよう編）`;
-        if (latestNext && latestNext.no > latestDone.no) {
-          epText += ` ／ 第${latestNext.no}回 ${latestNext.pref}（見つけよう編）`;
-        }
-        html += `<span class="status-pill highlight">📺 最新：${esc(epText)}まで反映済み</span>`;
+        if (latestNext && latestNext.no > latestDone.no) epText += ` ／ 第${latestNext.no}回 ${latestNext.pref}（見つけよう編）`;
+        html += `<span class="status-pill">📺 最新：${esc(epText)}まで反映済み</span>`;
       }
-      pillEl.innerHTML = html;
+      document.getElementById("statusPills").innerHTML = html;
     }
 
-    /* ==========================================
-       🎯 模擬ルーレット（2段階） ロジック
-       ========================================== */
+    /* 🎯 模擬ルーレット */
     const WHEEL_PALETTE = [
-      { bg: "#FF8A3D", text: "#FFFFFF" },
-      { bg: "#FFF2E2", text: "#5A3826" },
-      { bg: "#FF4D8D", text: "#FFFFFF" },
-      { bg: "#FFE6EF", text: "#5A3826" },
-      { bg: "#FFC107", text: "#5A3826" },
-      { bg: "#EFEAE4", text: "#5A3826" }
+      { bg: "#FF8A3D", text: "#FFFFFF" }, { bg: "#FFF2E2", text: "#5A3826" },
+      { bg: "#FF4D8D", text: "#FFFFFF" }, { bg: "#FFE6EF", text: "#5A3826" },
+      { bg: "#FFC107", text: "#5A3826" }, { bg: "#EFEAE4", text: "#5A3826" }
     ];
-
-    let targetPrefs = [];
-    let excludedAreas = new Set();
-    let rouletteStep = 1;
-    let selectedArea = "";
-    let activePool = [];
-    let currentAngle = -Math.PI / 2;
-    let isSpinning = false;
-    let soundEnabled = true;
-    let audioCtx = null;
-    let lastWinner = "";
+    let targetPrefs = [], excludedAreas = new Set(), rouletteStep = 1, selectedArea = "", activePool = [];
+    let currentAngle = -Math.PI / 2, isSpinning = false, soundEnabled = true, audioCtx = null, lastWinner = "";
 
     function ensureAudio() {
       if (!soundEnabled) return null;
-      if (!audioCtx) {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (Ctx) audioCtx = new Ctx();
-      }
+      if (!audioCtx) { const Ctx = window.AudioContext || window.webkitAudioContext; if (Ctx) audioCtx = new Ctx(); }
       if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
       return audioCtx;
     }
-
     function playTickSound() {
       if (!soundEnabled || !audioCtx) return;
       try {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = "triangle";
-        osc.frequency.setValueAtTime(760, audioCtx.currentTime);
+        const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+        osc.type = "triangle"; osc.frequency.setValueAtTime(760, audioCtx.currentTime);
         osc.frequency.exponentialRampToValueAtTime(320, audioCtx.currentTime + 0.035);
-        gain.gain.setValueAtTime(0.11, audioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.04);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start();
-        osc.stop(audioCtx.currentTime + 0.045);
+        gain.gain.setValueAtTime(0.11, audioCtx.currentTime); gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.04);
+        osc.connect(gain); gain.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + 0.045);
       } catch {}
     }
-
     function playStepChime() {
       if (!soundEnabled || !audioCtx) return;
       try {
         [523.25, 659.25, 783.99].forEach((freq, idx) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          const start = audioCtx.currentTime + idx * 0.08;
-          osc.type = "sine";
-          osc.frequency.setValueAtTime(freq, start);
-          gain.gain.setValueAtTime(0.13, start);
-          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.22);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(start);
-          osc.stop(start + 0.24);
+          const osc = audioCtx.createOscillator(), gain = audioCtx.createGain(), start = audioCtx.currentTime + idx * 0.08;
+          osc.type = "sine"; osc.frequency.setValueAtTime(freq, start);
+          gain.gain.setValueAtTime(0.13, start); gain.gain.exponentialRampToValueAtTime(0.001, start + 0.22);
+          osc.connect(gain); gain.connect(audioCtx.destination); osc.start(start); osc.stop(start + 0.24);
         });
       } catch {}
     }
-
     function playFanfare() {
       if (!soundEnabled || !audioCtx) return;
       try {
-        const notes = [523.25, 659.25, 783.99, 1046.5];
-        notes.forEach((freq, idx) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          const start = audioCtx.currentTime + idx * 0.09;
-          const dur = idx === notes.length - 1 ? 0.55 : 0.14;
-          osc.type = "sine";
-          osc.frequency.setValueAtTime(freq, start);
-          gain.gain.setValueAtTime(0.14, start);
-          gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(start);
-          osc.stop(start + dur + 0.02);
+        [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx, arr) => {
+          const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+          const start = audioCtx.currentTime + idx * 0.09, dur = idx === arr.length - 1 ? 0.55 : 0.14;
+          osc.type = "sine"; osc.frequency.setValueAtTime(freq, start);
+          gain.gain.setValueAtTime(0.14, start); gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
+          osc.connect(gain); gain.connect(audioCtx.destination); osc.start(start); osc.stop(start + dur + 0.02);
         });
       } catch {}
     }
-
     function toggleSound() {
       soundEnabled = !soundEnabled;
       const btn = document.getElementById("soundToggleBtn");
       btn.textContent = soundEnabled ? "🔊 効果音 ON" : "🔇 効果音 OFF";
       btn.classList.toggle("active", soundEnabled);
     }
-
     function launchConfetti() {
-      const layer = document.getElementById("confettiLayer");
-      const colors = ["#FF8A3D", "#FF4D8D", "#FFC107", "#6AB7F0", "#6EB33F"];
+      const layer = document.getElementById("confettiLayer"), colors = ["#FF8A3D", "#FF4D8D", "#FFC107", "#6AB7F0", "#6EB33F"];
       for (let i = 0; i < 45; i++) {
-        const el = document.createElement("div");
-        el.className = "confetti-piece";
-        el.style.left = `${Math.random() * 100}%`;
-        el.style.background = colors[i % colors.length];
+        const el = document.createElement("div"); el.className = "confetti-piece";
+        el.style.left = `${Math.random() * 100}%`; el.style.background = colors[i % colors.length];
         el.style.animationDelay = `${Math.random() * 0.35}s`;
-        el.style.width = `${7 + Math.random() * 6}px`;
-        el.style.height = `${7 + Math.random() * 6}px`;
-        layer.appendChild(el);
-        setTimeout(() => el.remove(), 2900);
+        el.style.width = `${7 + Math.random() * 6}px`; el.style.height = `${7 + Math.random() * 6}px`;
+        layer.appendChild(el); setTimeout(() => el.remove(), 2900);
       }
     }
-
     function getUnvisitedList() {
       const includeNext = document.getElementById("includeNextCheck").checked;
       return PREFS.map(p => p.name).filter(name => {
-        const isDone = prefMap[name] && prefMap[name].length > 0;
-        if (isDone) return false;
+        if (prefMap[name] && prefMap[name].length > 0) return false;
         const ep = epByPref[name];
-        const isNext = ep && ep.status === "next";
-        if (!includeNext && isNext) return false;
+        if (!includeNext && ep && ep.status === "next") return false;
         return true;
       });
     }
-
     function getAvailableAreas() {
       const targetSet = new Set(targetPrefs);
-      return AREA_DEFS.filter(area =>
-        !excludedAreas.has(area.name) && area.prefs.some(p => targetSet.has(p))
-      ).map(area => area.name);
+      return AREA_DEFS.filter(area => !excludedAreas.has(area.name) && area.prefs.some(p => targetSet.has(p))).map(a => a.name);
     }
-
     function getPrefsInArea(areaName) {
       const area = AREA_DEFS.find(a => a.name === areaName);
       if (!area) return [];
       const targetSet = new Set(targetPrefs);
       return area.prefs.filter(p => targetSet.has(p));
     }
-
-    function resetRouletteTargets() {
-      if (isSpinning) return;
-      targetPrefs = getUnvisitedList();
-      excludedAreas = new Set();
-      backToAreaRoulette();
-      renderTargetChecks();
-    }
-
-    function selectAllTargets(allFlag) {
-      if (isSpinning) return;
-      targetPrefs = allFlag ? PREFS.map(p => p.name) : [];
-      excludedAreas = new Set();
-      backToAreaRoulette();
-      renderTargetChecks();
-    }
-
+    function resetRouletteTargets() { if (!isSpinning) { targetPrefs = getUnvisitedList(); excludedAreas = new Set(); backToAreaRoulette(); renderTargetChecks(); } }
+    function selectAllTargets(allFlag) { if (!isSpinning) { targetPrefs = allFlag ? PREFS.map(p => p.name) : []; excludedAreas = new Set(); backToAreaRoulette(); renderTargetChecks(); } }
     function renderTargetChecks() {
       const set = new Set(targetPrefs);
-      const wrap = document.getElementById("targetChecks");
-      wrap.innerHTML = PREFS.map(p => `
-        <label class="target-check-item">
-          <input type="checkbox" value="${esc(p.name)}" ${set.has(p.name) ? "checked" : ""} onchange="onTargetCheckChange()" />
-          <span>${esc(p.name)}</span>
-        </label>
-      `).join("");
+      document.getElementById("targetChecks").innerHTML = PREFS.map(p => `<label class="target-check-item"><input type="checkbox" value="${esc(p.name)}" ${set.has(p.name) ? "checked" : ""} onchange="onTargetCheckChange()" /><span>${esc(p.name)}</span></label>`).join("");
     }
-
-    function onTargetCheckChange() {
-      if (isSpinning) return;
-      targetPrefs = [...document.querySelectorAll("#targetChecks input:checked")].map(el => el.value);
-      backToAreaRoulette();
-    }
-
+    function onTargetCheckChange() { if (!isSpinning) { targetPrefs = [...document.querySelectorAll("#targetChecks input:checked")].map(el => el.value); backToAreaRoulette(); } }
     function cryptoRand() {
-      if (window.crypto && window.crypto.getRandomValues) {
-        const arr = new Uint32Array(1);
-        window.crypto.getRandomValues(arr);
-        return arr[0] / 4294967296;
-      }
+      if (window.crypto && window.crypto.getRandomValues) { const arr = new Uint32Array(1); window.crypto.getRandomValues(arr); return arr[0] / 4294967296; }
       return Math.random();
     }
-
     function backToAreaRoulette() {
       if (isSpinning) return;
-      rouletteStep = 1;
-      selectedArea = "";
-      lastWinner = "";
-      activePool = getAvailableAreas();
-      currentAngle = cryptoRand() * Math.PI * 2;
+      rouletteStep = 1; selectedArea = ""; lastWinner = "";
+      activePool = getAvailableAreas(); currentAngle = cryptoRand() * Math.PI * 2;
       document.getElementById("rouletteResult").classList.remove("show", "final");
-      updateRouletteUI();
-      drawWheel();
+      updateRouletteUI(); drawWheel();
     }
-
     function updateRouletteUI() {
-      const stepperEl = document.getElementById("rouletteStepper");
-      const countEl = document.getElementById("rouletteCountText");
-      const previewEl = document.getElementById("roulettePoolPreview");
-      const btn = document.getElementById("spinBtn");
-
+      const stepperEl = document.getElementById("rouletteStepper"), countEl = document.getElementById("rouletteCountText"),
+            previewEl = document.getElementById("roulettePoolPreview"), btn = document.getElementById("spinBtn");
       if (rouletteStep === 1 && !selectedArea) {
-        stepperEl.innerHTML = `
-          <span class="r-step-pill active">① 地方を選ぶ</span>
-          <span style="color:var(--muted-text); font-size:0.8rem;">▶</span>
-          <span class="r-step-pill">② 県を選ぶ</span>
-        `;
+        stepperEl.innerHTML = `<span class="r-step-pill active">① 地方を選ぶ</span><span style="color:var(--muted-text); font-size:0.8rem;">▶</span><span class="r-step-pill">② 県を選ぶ</span>`;
         countEl.textContent = `STEP 1｜対象：残り ${activePool.length} 地方（計 ${targetPrefs.length} 県）`;
-        previewEl.textContent = activePool.length > 0
-          ? activePool.map(a => `${a} (${getPrefsInArea(a).length})`).join(" / ")
-          : "対象の地方がありません";
-        btn.textContent = "🎯 ステップ1：地方ルーレットを回す！";
-        btn.disabled = (activePool.length === 0 || isSpinning);
+        previewEl.textContent = activePool.length > 0 ? activePool.map(a => `${a} (${getPrefsInArea(a).length})`).join(" / ") : "対象の地方がありません";
+        btn.textContent = "🎯 ステップ1：地方ルーレットを回す！"; btn.disabled = (activePool.length === 0 || isSpinning);
       } else if (rouletteStep === 1 && selectedArea) {
         const areaPrefs = getPrefsInArea(selectedArea);
-        stepperEl.innerHTML = `
-          <span class="r-step-pill done">✓ ① 地方：${esc(selectedArea)}</span>
-          <span style="color:var(--muted-text); font-size:0.8rem;">▶</span>
-          <span class="r-step-pill active-pink">② 県を選ぶ</span>
-        `;
+        stepperEl.innerHTML = `<span class="r-step-pill done">✓ ① 地方：${esc(selectedArea)}</span><span style="color:var(--muted-text); font-size:0.8rem;">▶</span><span class="r-step-pill active-pink">② 県を選ぶ</span>`;
         countEl.textContent = `STEP 2 準備完了｜【${selectedArea}】の残り ${areaPrefs.length} 県`;
         previewEl.textContent = `候補：${areaPrefs.join("・")}`;
-        btn.textContent = `🎯 ステップ2：【${selectedArea}】の県ルーレットを回す！`;
-        btn.disabled = (areaPrefs.length === 0 || isSpinning);
+        btn.textContent = `🎯 ステップ2：【${selectedArea}】の県ルーレットを回す！`; btn.disabled = (areaPrefs.length === 0 || isSpinning);
       } else {
-        stepperEl.innerHTML = `
-          <span class="r-step-pill done">✓ ① 地方：${esc(selectedArea)}</span>
-          <span style="color:var(--muted-text); font-size:0.8rem;">▶</span>
-          <span class="r-step-pill active-pink">② 県を選ぶ</span>
-        `;
+        stepperEl.innerHTML = `<span class="r-step-pill done">✓ ① 地方：${esc(selectedArea)}</span><span style="color:var(--muted-text); font-size:0.8rem;">▶</span><span class="r-step-pill active-pink">② 県を選ぶ</span>`;
         countEl.textContent = `STEP 2｜【${selectedArea}】の対象：${activePool.length} 県`;
         previewEl.textContent = activePool.length > 0 ? `候補：${activePool.join("・")}` : "この地方の対象県がなくなりました";
-        btn.textContent = `🔄 【${selectedArea}】でもう一度回す`;
-        btn.disabled = (activePool.length === 0 || isSpinning);
+        btn.textContent = `🔄 【${selectedArea}】でもう一度回す`; btn.disabled = (activePool.length === 0 || isSpinning);
       }
     }
-
     function getPointerIndex(angle, count) {
       if (count <= 0) return -1;
       const slice = (Math.PI * 2) / count;
@@ -1882,425 +1183,231 @@
       if (rel < 0) rel += Math.PI * 2;
       return Math.floor(rel / slice) % count;
     }
-
     function drawWheel() {
-      const canvas = document.getElementById("rouletteCanvas");
-      const ctx = canvas.getContext("2d");
-      const cx = canvas.width / 2;
-      const cy = canvas.height / 2;
-      const radius = cx - 14;
-
+      const canvas = document.getElementById("rouletteCanvas"), ctx = canvas.getContext("2d");
+      const cx = canvas.width / 2, cy = canvas.height / 2, radius = cx - 14;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-
       const n = activePool.length;
       if (n === 0) {
-        ctx.beginPath();
-        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-        ctx.fillStyle = "#EFEAE4";
-        ctx.fill();
-        ctx.fillStyle = "#856E60";
-        ctx.font = "bold 24px sans-serif";
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText("対象がありません", cx, cy);
-        return;
+        ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.fillStyle = "#EFEAE4"; ctx.fill();
+        ctx.fillStyle = "#856E60"; ctx.font = "bold 24px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText("対象がありません", cx, cy); return;
       }
-
       if (n === 1) {
-        ctx.beginPath();
-        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-        ctx.fillStyle = WHEEL_PALETTE[0].bg;
-        ctx.fill();
-        ctx.lineWidth = 7;
-        ctx.strokeStyle = "#5A3826";
-        ctx.stroke();
-
-        ctx.save();
-        ctx.translate(cx, cy);
-        ctx.rotate(currentAngle + Math.PI / 2);
-        ctx.fillStyle = "#FFFFFF";
-        ctx.font = `bold 34px "Hiragino Maru Gothic ProN", "Meiryo", sans-serif`;
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText(activePool[0], 0, -radius * 0.48);
-        ctx.restore();
+        ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.fillStyle = WHEEL_PALETTE[0].bg; ctx.fill();
+        ctx.lineWidth = 7; ctx.strokeStyle = "#5A3826"; ctx.stroke();
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(currentAngle + Math.PI / 2);
+        ctx.fillStyle = "#FFFFFF"; ctx.font = `bold 34px "Hiragino Maru Gothic ProN", "Meiryo", sans-serif`;
+        ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(activePool[0], 0, -radius * 0.48); ctx.restore();
         return;
       }
-
-      const slice = (Math.PI * 2) / n;
-      const fontSize = n <= 6 ? 24 : (n <= 10 ? 22 : (n <= 20 ? 18 : 15));
-
+      const slice = (Math.PI * 2) / n, fontSize = n <= 6 ? 24 : (n <= 10 ? 22 : (n <= 20 ? 18 : 15));
       for (let i = 0; i < n; i++) {
-        const start = currentAngle + i * slice;
-        const end = start + slice;
-        const pal = WHEEL_PALETTE[i % WHEEL_PALETTE.length];
-
-        ctx.beginPath();
-        ctx.moveTo(cx, cy);
-        ctx.arc(cx, cy, radius, start, end);
-        ctx.closePath();
-        ctx.fillStyle = pal.bg;
-        ctx.fill();
-        ctx.lineWidth = 2.5;
-        ctx.strokeStyle = "#FFFFFF";
-        ctx.stroke();
-
-        ctx.save();
-        ctx.translate(cx, cy);
-        ctx.rotate(start + slice / 2);
-        ctx.fillStyle = pal.text;
-        ctx.font = `bold ${fontSize}px "Hiragino Maru Gothic ProN", "Meiryo", sans-serif`;
-        ctx.textAlign = "right";
-        ctx.textBaseline = "middle";
-        ctx.fillText(activePool[i], radius - 22, 0);
-        ctx.restore();
+        const start = currentAngle + i * slice, end = start + slice, pal = WHEEL_PALETTE[i % WHEEL_PALETTE.length];
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, radius, start, end); ctx.closePath();
+        ctx.fillStyle = pal.bg; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(start + slice / 2);
+        ctx.fillStyle = pal.text; ctx.font = `bold ${fontSize}px "Hiragino Maru Gothic ProN", "Meiryo", sans-serif`;
+        ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillText(activePool[i], radius - 22, 0); ctx.restore();
       }
-
-      ctx.beginPath();
-      ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-      ctx.lineWidth = 7;
-      ctx.strokeStyle = "#5A3826";
-      ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.lineWidth = 7; ctx.strokeStyle = "#5A3826"; ctx.stroke();
     }
-
     function spinRoulette() {
       if (isSpinning) return;
-
-      if (rouletteStep === 1 && selectedArea) {
-        rouletteStep = 2;
-        activePool = getPrefsInArea(selectedArea);
-        currentAngle = cryptoRand() * Math.PI * 2;
-      }
-
+      if (rouletteStep === 1 && selectedArea) { rouletteStep = 2; activePool = getPrefsInArea(selectedArea); currentAngle = cryptoRand() * Math.PI * 2; }
       if (activePool.length === 0) return;
-      ensureAudio();
-
-      isSpinning = true;
-      updateRouletteUI();
+      ensureAudio(); isSpinning = true; updateRouletteUI();
       document.getElementById("rouletteResult").classList.remove("show", "final");
 
-      const n = activePool.length;
-      const slice = (Math.PI * 2) / n;
-
-      // 厳密に均等確率（1/n）で当選インデックスを先に抽選
-      const targetIdx = Math.floor(cryptoRand() * n);
-      // 当選扇形の内側（端ギリギリを避けた15%〜85%の位置）に止まる角度を逆算
-      const posInSlice = 0.15 + cryptoRand() * 0.70;
-      const desiredAngle = -Math.PI / 2 - (targetIdx + posInSlice) * slice;
-
-      const startAngle = currentAngle;
+      const n = activePool.length, slice = (Math.PI * 2) / n;
+      const targetIdx = Math.floor(cryptoRand() * n), posInSlice = 0.15 + cryptoRand() * 0.70;
+      const desiredAngle = -Math.PI / 2 - (targetIdx + posInSlice) * slice, startAngle = currentAngle;
       let deltaMod = (desiredAngle - startAngle) % (Math.PI * 2);
       if (deltaMod <= 0) deltaMod += Math.PI * 2;
 
-      const extraSpins = (6 + Math.floor(cryptoRand() * 4)) * Math.PI * 2;
-      const totalDelta = extraSpins + deltaMod;
-      const duration = rouletteStep === 1 ? 3800 : 4600;
-      const startTime = performance.now();
+      const totalDelta = (6 + Math.floor(cryptoRand() * 4)) * Math.PI * 2 + deltaMod;
+      const duration = rouletteStep === 1 ? 3800 : 4600, startTime = performance.now();
       let prevIdx = getPointerIndex(currentAngle, n);
 
       function step(now) {
-        const elapsed = now - startTime;
-        const t = Math.min(elapsed / duration, 1);
-        const ease = 1 - Math.pow(1 - t, 4);
-        currentAngle = startAngle + totalDelta * ease;
-        drawWheel();
-
+        const t = Math.min((now - startTime) / duration, 1), ease = 1 - Math.pow(1 - t, 4);
+        currentAngle = startAngle + totalDelta * ease; drawWheel();
         const currIdx = getPointerIndex(currentAngle, n);
-        if (currIdx !== prevIdx) {
-          playTickSound();
-          prevIdx = currIdx;
-        }
-
-        if (t < 1) {
-          requestAnimationFrame(step);
-        } else {
-          isSpinning = false;
-          showStepResult(activePool[targetIdx]);
-        }
+        if (currIdx !== prevIdx) { playTickSound(); prevIdx = currIdx; }
+        if (t < 1) requestAnimationFrame(step);
+        else { isSpinning = false; showStepResult(activePool[targetIdx]); }
       }
-
       requestAnimationFrame(step);
     }
-
     function showStepResult(winner) {
-      const resBox = document.getElementById("rouletteResult");
-      const subEl = document.getElementById("resultSub");
-      const nameEl = document.getElementById("resultPrefName");
-      const hintEl = document.getElementById("resultHint");
-      const actEl = document.getElementById("resultActions");
-
+      const resBox = document.getElementById("rouletteResult"), subEl = document.getElementById("resultSub"),
+            nameEl = document.getElementById("resultPrefName"), hintEl = document.getElementById("resultHint"), actEl = document.getElementById("resultActions");
       if (rouletteStep === 1) {
-        selectedArea = winner;
-        const areaPrefs = getPrefsInArea(selectedArea);
-        subEl.textContent = "🎯 ステップ1 予想地方が決定！";
-        nameEl.textContent = `【 ${selectedArea} 】`;
+        selectedArea = winner; const areaPrefs = getPrefsInArea(selectedArea);
+        subEl.textContent = "🎯 ステップ1 予想地方が決定！"; nameEl.textContent = `【 ${selectedArea} 】`;
         hintEl.textContent = `この地方の残り ${areaPrefs.length} 県（${areaPrefs.join("・")}）から抽選します！上のボタンを押してください👇`;
-        actEl.innerHTML = `
-          <button class="result-sub-btn" onclick="respinArea()">🔄 地方をもう一度回す</button>
-          <button class="result-sub-btn" onclick="excludeLastArea()">🚫 この地方を外して引き直す</button>
-        `;
-        resBox.classList.remove("final");
-        resBox.classList.add("show");
-        playStepChime();
+        actEl.innerHTML = `<button class="result-sub-btn" onclick="respinArea()">🔄 地方をもう一度回す</button><button class="result-sub-btn" onclick="excludeLastArea()">🚫 この地方を外して引き直す</button>`;
+        resBox.classList.remove("final"); resBox.classList.add("show"); playStepChime();
       } else {
         lastWinner = winner;
-        subEl.textContent = `🎉 【${selectedArea}】からの次回予想はこちら！`;
-        nameEl.textContent = `✨ ${lastWinner} ✨`;
+        subEl.textContent = `🎉 【${selectedArea}】からの次回予想はこちら！`; nameEl.textContent = `✨ ${lastWinner} ✨`;
         hintEl.textContent = "この結果になるかも…！？次回の配信もお楽しみに🍴";
-        actEl.innerHTML = `
-          <button class="result-sub-btn" onclick="excludeLastWinner()">🚫 この県を外して引き直す</button>
-          <button class="result-sub-btn" onclick="spinRoulette()">🔄 同じ地方で引き直す</button>
-          <button class="result-sub-btn" onclick="backToAreaRoulette()">↩ 地方ルーレットからやり直す</button>
-        `;
-        resBox.classList.add("show", "final");
-        playFanfare();
-        launchConfetti();
+        actEl.innerHTML = `<button class="result-sub-btn" onclick="excludeLastWinner()">🚫 この県を外して引き直す</button><button class="result-sub-btn" onclick="spinRoulette()">🔄 同じ地方で引き直す</button><button class="result-sub-btn" onclick="backToAreaRoulette()">↩ 地方ルーレットからやり直す</button>`;
+        resBox.classList.add("show", "final"); playFanfare(); launchConfetti();
       }
-
       updateRouletteUI();
     }
-
-    function respinArea() {
-      if (isSpinning) return;
-      selectedArea = "";
-      spinRoulette();
-    }
-
-    function excludeLastArea() {
-      if (isSpinning || !selectedArea) return;
-      excludedAreas.add(selectedArea);
-      backToAreaRoulette();
-    }
-
+    function respinArea() { if (!isSpinning) { selectedArea = ""; spinRoulette(); } }
+    function excludeLastArea() { if (!isSpinning && selectedArea) { excludedAreas.add(selectedArea); backToAreaRoulette(); } }
     function excludeLastWinner() {
       if (isSpinning || !lastWinner) return;
-      targetPrefs = targetPrefs.filter(p => p !== lastWinner);
-      activePool = getPrefsInArea(selectedArea);
-      lastWinner = "";
+      targetPrefs = targetPrefs.filter(p => p !== lastWinner); activePool = getPrefsInArea(selectedArea); lastWinner = "";
       document.getElementById("rouletteResult").classList.remove("show", "final");
-      renderTargetChecks();
-      updateRouletteUI();
-      drawWheel();
+      renderTargetChecks(); updateRouletteUI(); drawWheel();
     }
 
     function renderAll() {
-      const kw = document.getElementById("searchInput").value.trim().toLowerCase();
-      const pf = document.getElementById("prefSelect").value;
-
+      const kw = document.getElementById("searchInput").value.trim().toLowerCase(), pf = document.getElementById("prefSelect").value;
       const filtered = items.filter(item => {
-        const epText = item.epNo ? `第${item.epNo}回` : "";
-        const text = `${epText} ${item.pref} ${item.name} ${item.category} ${item.memo}`.toLowerCase();
+        const rev = item.review, epText = item.epNo ? `第${item.epNo}回` : "", revText = rev ? `${rev.hook} ${rev.note || ""}` : "";
+        const text = `${epText} ${item.pref} ${item.name} ${item.category} ${item.memo} ${revText}`.toLowerCase();
         if (kw && !text.includes(kw)) return false;
         if (pf && item.pref !== pf) return false;
         if (selectedCat && item.category !== selectedCat) return false;
+        if (selectedSceneFilter) {
+          if (!rev) return false;
+          if (rev.rankTag !== selectedSceneFilter && !(rev.scenes || []).includes(selectedSceneFilter)) return false;
+        }
         return true;
       });
-
       document.getElementById("hitCount").textContent = `${filtered.length}品 表示中`;
-      document.getElementById("souvenirList").innerHTML =
-        filtered.map(item => createItemRow(item, true)).join("") ||
-        "<p style='padding:1rem; margin:0; color:var(--muted-text);'>条件に合う商品が見つかりませんでした。</p>";
+      document.getElementById("souvenirList").innerHTML = filtered.map(item => createItemRow(item, true)).join("") || "<p style='padding:1rem; margin:0; color:var(--muted-text);'>条件に合う商品が見つかりませんでした。</p>";
     }
 
     function buildUI(episodesData, itemRows) {
-      episodeList = episodesData;
-      epByPref = {};
+      episodeList = episodesData; epByPref = {};
       episodeList.forEach(ep => { epByPref[normPref(ep.pref)] = ep; });
-
-      items = [];
-      prefMap = {};
+      items = []; prefMap = {};
 
       itemRows.forEach((cols, idx) => {
         if (!cols || cols.length < 2) return;
-        const rawPref = (cols[0] || "").trim();
-        const name = (cols[1] || "").trim();
+        const rawPref = (cols[0] || "").trim(), name = (cols[1] || "").trim();
         if (idx === 0 && (rawPref === "都道府県" || name === "商品名")) return;
         const pref = normPref(rawPref);
         if (!pref || !name) return;
 
+        // A〜F列（既存列：4〜6列のままでも安全に動作）
         const url = (cols[2] || "").trim();
         const category = normalizeCategory(cols[3], name);
         const col4 = (cols[4] || "").trim();
         const col5 = (cols[5] || "").trim();
-        let memo = col4;
-        let officialUrl = col5;
-        if (!officialUrl && /^https?:\/\//i.test(col4)) {
-          officialUrl = col4;
-          memo = "";
-        }
+        let memo = col4, officialUrl = col5;
+        if (!officialUrl && /^https?:\/\//i.test(col4)) { officialUrl = col4; memo = ""; }
 
-        const yt = parseYouTube(url);
-        const ep = epByPref[pref];
-        const pl = SITE_CONFIG.playlistId ? `&list=${SITE_CONFIG.playlistId}` : "";
+        // G〜J列（スプレッドシートからのレビュー直接入力、未入力時は REVIEW_DATA へフォールバック）
+        const hookCol   = (cols[6] || "").trim();
+        const rankCol   = normalizeRankTag(cols[7]);
+        const scenesCol = (cols[8] || "").trim();
+        const noteCol   = (cols[9] || "").trim();
+        const scenesArr = scenesCol ? scenesCol.split(/[,，、\s]+/).map(s => s.trim()).filter(Boolean) : [];
+
+        const hasSheetReview = Boolean(hookCol || rankCol || scenesArr.length > 0 || noteCol);
+        const review = hasSheetReview
+          ? { rankTag: rankCol, scenes: scenesArr, hook: hookCol, note: noteCol }
+          : findItemReview(pref, name);
+
+        const yt = parseYouTube(url), ep = epByPref[pref], pl = SITE_CONFIG.playlistId ? `&list=${SITE_CONFIG.playlistId}` : "";
         const urlWithPl = url && !url.includes("list=") && pl ? `${url}${pl}` : url;
-
-        const item = { pref, epNo: ep ? ep.no : null, name, url: urlWithPl, category, memo, officialUrl, ...yt };
+        const item = { pref, epNo: ep ? ep.no : null, name, url: urlWithPl, category, memo, officialUrl, review, ...yt };
         items.push(item);
         if (!prefMap[pref]) prefMap[pref] = [];
         prefMap[pref].push(item);
       });
 
-      const mapEl = document.getElementById("japanMap");
-      const epEl = document.getElementById("episodeList");
-      mapEl.innerHTML = "";
-      epEl.innerHTML = "";
-      let doneCount = 0;
-
+      const mapEl = document.getElementById("japanMap"), epEl = document.getElementById("episodeList");
+      mapEl.innerHTML = ""; epEl.innerHTML = ""; let doneCount = 0;
       PREFS.forEach(p => {
-        const list = prefMap[p.name] || [];
-        const ep = epByPref[p.name];
+        const list = prefMap[p.name] || [], ep = epByPref[p.name];
         const status = list.length > 0 ? "done" : (ep && ep.status === "next" ? "next" : "none");
         if (status === "done") doneCount++;
-
         const btn = document.createElement("button");
-        btn.className = `pref-tile status-${status}`;
-        btn.textContent = p.name;
-        btn.dataset.pref = p.name;
-        btn.style.gridColumn = `${p.c} / span ${p.w || 1}`;
-        btn.style.gridRow = `${p.r} / span ${p.h || 1}`;
+        btn.className = `pref-tile status-${status}`; btn.textContent = p.name; btn.dataset.pref = p.name;
+        btn.style.gridColumn = `${p.c} / span ${p.w || 1}`; btn.style.gridRow = `${p.r} / span ${p.h || 1}`;
         btn.onclick = () => selectPref(p.name);
         mapEl.appendChild(btn);
       });
-
       episodeList.forEach(ep => {
-        const pName = normPref(ep.pref);
-        const list = prefMap[pName] || [];
-        const isNext = list.length === 0 && ep.status === "next";
+        const pName = normPref(ep.pref), list = prefMap[pName] || [], isNext = list.length === 0 && ep.status === "next";
         const card = document.createElement("button");
-        card.className = `ep-card ${isNext ? "is-next" : ""}`;
-        card.dataset.pref = pName;
-        card.innerHTML = `
-          <div class="ep-no">第${ep.no}回</div>
-          <div class="ep-pref">${esc(pName)}編</div>
-          <div class="ep-sub">${list.length > 0 ? `制覇済み（${list.length}品）` : "次回予定（見つけよう公開中）"}</div>
-        `;
+        card.className = `ep-card ${isNext ? "is-next" : ""}`; card.dataset.pref = pName;
+        card.innerHTML = `<div class="ep-no">第${ep.no}回</div><div class="ep-pref">${esc(pName)}編</div><div class="ep-sub">${list.length > 0 ? `制覇済み（${list.length}品）` : "次回予定（見つけよう公開中）"}</div>`;
         card.onclick = () => selectPref(pName);
         epEl.appendChild(card);
       });
 
-      document.getElementById("progressCount").textContent =
-        `${doneCount} / 47 都道府県制覇（${Math.round(doneCount / 47 * 100)}%）｜計 ${items.length}品`;
+      document.getElementById("progressCount").textContent = `${doneCount} / 47 都道府県制覇（${Math.round(doneCount / 47 * 100)}%）｜計 ${items.length}品`;
       document.getElementById("progressBar").style.width = `${(doneCount / 47) * 100}%`;
-
-      renderAreaProgress();
-      renderStatusPills();
-      resetRouletteTargets();
+      renderAreaProgress(); renderStatusPills(); resetRouletteTargets();
 
       const prefSelect = document.getElementById("prefSelect");
       prefSelect.innerHTML = `<option value="">すべての都道府県（開催順）</option>`;
       episodeList.forEach(ep => {
         const pName = normPref(ep.pref);
         if (!prefMap[pName]) return;
-        const opt = document.createElement("option");
-        opt.value = pName;
-        opt.textContent = `第${ep.no}回 ${pName} (${prefMap[pName].length}品)`;
+        const opt = document.createElement("option"); opt.value = pName; opt.textContent = `第${ep.no}回 ${pName} (${prefMap[pName].length}品)`;
         prefSelect.appendChild(opt);
       });
 
-      catCounts = {};
-      items.forEach(i => {
-        if (i.category) catCounts[i.category] = (catCounts[i.category] || 0) + 1;
-      });
+      catCounts = {}; items.forEach(i => { if (i.category) catCounts[i.category] = (catCounts[i.category] || 0) + 1; });
       const chipOrder = ["スイーツ・スナック", "飲み物", "おつまみ・惣菜", "麺・ごはん", "スープ", "調味料・ご飯のお供"];
       catList = [...new Set([...chipOrder, ...Object.keys(catCounts)])].filter(c => catCounts[c] > 0);
-
-      renderStats();
-      renderAll();
+      renderStats(); renderSceneChips(); renderAll();
     }
+
+    function openContactModal() {
+      const bg = document.getElementById("contactModalBg"), body = document.getElementById("contactModalBody"), rawUrl = (SITE_CONFIG.contactFormUrl || "").trim();
+      if (!rawUrl) body.innerHTML = `<p style="margin:0;">現在、連絡フォームを準備中です。</p>`;
+      else if (rawUrl.includes("docs.google.com/forms/")) {
+        const base = rawUrl.split("?")[0];
+        body.innerHTML = `<p style="margin:0 0 0.7rem; color:var(--muted-text); font-size:0.82rem;">誤情報・タイムスタンプの間違い・掲載削除のご要望などがありましたら、以下のフォームよりご連絡ください。</p><iframe class="contact-iframe" src="${esc(base)}?embedded=true" title="お問い合わせフォーム">読み込んでいます…</iframe><div style="text-align:center; margin-top:0.6rem;"><a href="${esc(rawUrl)}" target="_blank" rel="noopener" style="font-size:0.8rem; color:var(--done-orange); font-weight:bold;">表示されない場合は別タブで開く ↗</a></div>`;
+      } else {
+        body.innerHTML = `<p style="margin:0 0 1rem;">誤情報のご報告や掲載内容に関するご連絡は、以下の専用フォームより受け付けております。</p><div style="text-align:center;"><a href="${esc(rawUrl)}" target="_blank" rel="noopener" class="playlist-btn" style="background:var(--choco-brown);">📝 連絡フォームを開く ↗</a></div>`;
+      }
+      bg.classList.add("open");
+    }
+    function closeContactModal() { document.getElementById("contactModalBg").classList.remove("open"); }
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeContactModal(); });
 
     async function init() {
       document.getElementById("fallbackTitle").textContent = SITE_CONFIG.title;
       document.getElementById("siteSubtitle").textContent = SITE_CONFIG.subtitle;
       document.getElementById("siteFooter").textContent = SITE_CONFIG.disclaimer;
       document.getElementById("playlistBtn").href = `https://www.youtube.com/playlist?list=${SITE_CONFIG.playlistId}`;
-
       renderProfile();
 
-      let itemRows = RAW_CSV_DATA.trim() ? parseCSV(RAW_CSV_DATA.trim()) : [];
-      let episodesData = EPISODES;
-
+      let itemRows = RAW_CSV_DATA.trim() ? parseCSV(RAW_CSV_DATA.trim()) : [], episodesData = EPISODES;
       if (SITE_CONFIG.sheetItemsCsvUrl) {
-        try {
-          itemRows = await loadSheetViaJsonp(SITE_CONFIG.sheetItemsCsvUrl);
-          console.log(`✅ 商品スプレッドシート読込成功（${itemRows.length}行）`);
-        } catch (e) {
-          console.warn("商品スプレッドシートの取得に失敗したためバックアップを使用します:", e);
-        }
+        try { itemRows = await loadSheetViaJsonp(SITE_CONFIG.sheetItemsCsvUrl); console.log(`✅ 商品スプレッドシート読込成功（${itemRows.length}行）`); }
+        catch (e) { console.warn("商品スプレッドシートの取得に失敗したためバックアップを使用します:", e); }
       }
-
       if (SITE_CONFIG.sheetEpisodesCsvUrl) {
         try {
-          const rows = await loadSheetViaJsonp(SITE_CONFIG.sheetEpisodesCsvUrl);
-          const parsedEps = [];
+          const rows = await loadSheetViaJsonp(SITE_CONFIG.sheetEpisodesCsvUrl), parsedEps = [];
           rows.forEach((cols, idx) => {
-            const noRaw = (cols[0] || "").trim();
-            const pref = (cols[1] || "").trim();
+            const noRaw = (cols[0] || "").trim(), pref = (cols[1] || "").trim();
             if (idx === 0 && (isNaN(Number(noRaw)) || pref === "都道府県")) return;
             if (!noRaw || !pref) return;
-            parsedEps.push({
-              no: Number(noRaw),
-              pref,
-              selectUrl: (cols[2] || "").trim(),
-              status: (cols[3] || "").trim()
-            });
+            parsedEps.push({ no: Number(noRaw), pref, selectUrl: (cols[2] || "").trim(), status: (cols[3] || "").trim() });
           });
           if (parsedEps.length > 0) episodesData = parsedEps;
           console.log(`✅ 開催順スプレッドシート読込成功（${parsedEps.length}件）`);
-        } catch (e) {
-          console.warn("開催順スプレッドシートの取得に失敗したためバックアップを使用します:", e);
-        }
+        } catch (e) { console.warn("開催順スプレッドシートの取得に失敗したためバックアップを使用します:", e); }
       }
-
       buildUI(episodesData, itemRows);
     }
 
     document.getElementById("searchInput").addEventListener("input", renderAll);
     document.getElementById("prefSelect").addEventListener("change", renderAll);
-
-function openContactModal() {
-      const bg = document.getElementById("contactModalBg");
-      const body = document.getElementById("contactModalBody");
-      const rawUrl = (SITE_CONFIG.contactFormUrl || "").trim();
-
-      if (!rawUrl) {
-        body.innerHTML = `<p style="margin:0;">現在、連絡フォームを準備中です。</p>`;
-      } else if (rawUrl.includes("docs.google.com/forms/")) {
-        const base = rawUrl.split("?")[0];
-        const embedUrl = `${base}?embedded=true`;
-        body.innerHTML = `
-          <p style="margin:0 0 0.7rem; color:var(--muted-text); font-size:0.82rem;">
-            誤情報・タイムスタンプの間違い・掲載削除のご要望などがありましたら、以下のフォームよりご連絡ください。
-          </p>
-          <iframe class="contact-iframe" src="${esc(embedUrl)}" title="お問い合わせフォーム">読み込んでいます…</iframe>
-          <div style="text-align:center; margin-top:0.6rem;">
-            <a href="${esc(rawUrl)}" target="_blank" rel="noopener" style="font-size:0.8rem; color:var(--done-orange); font-weight:bold;">
-              表示されない場合は別タブで開く ↗
-            </a>
-          </div>
-        `;
-      } else {
-        body.innerHTML = `
-          <p style="margin:0 0 1rem;">
-            誤情報のご報告や掲載内容に関するご連絡は、以下の専用フォームより受け付けております。
-          </p>
-          <div style="text-align:center;">
-            <a href="${esc(rawUrl)}" target="_blank" rel="noopener" class="playlist-btn" style="background:var(--choco-brown);">
-              📝 連絡フォームを開く ↗
-            </a>
-          </div>
-        `;
-      }
-      bg.classList.add("open");
-    }
-
-    function closeContactModal() {
-      document.getElementById("contactModalBg").classList.remove("open");
-    }
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeContactModal();
-    });
-
     init();
   </script>
 </body>
