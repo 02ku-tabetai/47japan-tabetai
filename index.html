@@ -383,25 +383,10 @@
     }
     .item-title-link:hover { color: #D45B12; border-bottom: 1.5px solid #D45B12; }
     .item-ext-mark { font-size: 0.72rem; color: var(--muted-text); margin-left: 0.25rem; font-weight: normal; }
-/* チャット風の吹き出しデザイン */
+/* 商品コメントの吹き出しデザイン */
     .item-hook {
       position: relative;
-      margin-top: 0.32rem;
-      margin-left: 36px;
-      padding: 0.42rem 0.78rem;
-      font-size: 0.8rem;
-      line-height: 1.48;
-      color: var(--choco-brown);
-      background: #FFF9F2;
-      border: 1.5px solid #F3CEAD;
-      border-radius: 12px;
-    }
-    /* 左側の丸アイコン */
-/* チャット風の吹き出しデザイン */
-    .item-hook {
-      position: relative;
-      margin-top: 0.45rem;
-      margin-left: 52px;
+      margin-top: 0.55rem;
       padding: 0.45rem 0.85rem;
       font-size: 0.8rem;
       line-height: 1.48;
@@ -410,37 +395,24 @@
       border: 1.5px solid #F3CEAD;
       border-radius: 12px;
     }
-    /* 左側のアイコン（サイズアップ・背景＆枠なし） */
-    .item-hook::before {
-      content: "";
-      position: absolute;
-      left: -52px;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 42px;
-      height: 42px;
-      background: url("rio-icon.png") center/contain no-repeat;
-    }
-    /* 吹き出しの左向きシッポ */
+    /* 上の商品名を指す上向きシッポ */
     .item-hook::after {
       content: "";
       position: absolute;
-      left: -6px;
-      top: 50%;
+      left: 16px;
+      top: -5.5px;
       width: 9px;
       height: 9px;
       background: #FFF9F2;
+      border-top: 1.5px solid #F3CEAD;
       border-left: 1.5px solid #F3CEAD;
-      border-bottom: 1.5px solid #F3CEAD;
-      transform: translateY(-50%) rotate(45deg);
+      transform: rotate(45deg);
     }
     .item-note-sub {
       font-size: 0.74rem;
       color: var(--muted-text);
-      margin-left: 52px;
       margin-top: 0.25rem;
-    }
-    .item-memo { font-size: 0.82rem; color: var(--muted-text); width: 100%; }
+    }    .item-memo { font-size: 0.82rem; color: var(--muted-text); width: 100%; }
     .time-link {
       flex-shrink: 0; font-size: 0.8rem; text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 999px;
       background: #FFF4EB; color: #D45B12; font-weight: bold; border: 1.5px solid #FFD2B3; white-space: nowrap; transition: all 0.12s;
