@@ -241,7 +241,77 @@
       border: 1px solid #FFD2B3; padding: 0.25rem 0.7rem; border-radius: 999px; transition: all 0.12s;
     }
     .pickup-jump-btn:hover { background: var(--done-orange); color: #fff; border-color: var(--done-orange); }
-    .review-disclaimer { font-size: 0.76rem; color: var(--muted-text); background: #FFFFFF; border: 1px solid #E5D9CC; border-radius: 10px; padding: 0.42rem 0.8rem; margin-bottom: 0.85rem; }
+    .review-disclaimer { margin-bottom: 0.9rem; }
+    .disclaimer-chat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .disclaimer-avatar {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 5px rgba(90, 56, 38, 0.14));
+    }
+    .disclaimer-bubble {
+      position: relative;
+      background: #FFF9F2;
+      border: 1.5px solid #F3CEAD;
+      color: var(--choco-brown);
+      font-size: 0.8rem;
+      font-weight: bold;
+      border-radius: 12px;
+      padding: 0.5rem 0.9rem;
+      line-height: 1.45;
+    }
+    .disclaimer-bubble::after {
+      content: "";
+      position: absolute;
+      left: -5.5px;
+      top: 50%;
+      width: 9px;
+      height: 9px;
+      background: #FFF9F2;
+      border-left: 1.5px solid #F3CEAD;
+      border-bottom: 1.5px solid #F3CEAD;
+      transform: translateY(-50%) rotate(45deg);
+    }.review-disclaimer { margin-bottom: 0.9rem; }
+    .disclaimer-chat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .disclaimer-avatar {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 5px rgba(90, 56, 38, 0.14));
+    }
+    .disclaimer-bubble {
+      position: relative;
+      background: #FFF9F2;
+      border: 1.5px solid #F3CEAD;
+      color: var(--choco-brown);
+      font-size: 0.8rem;
+      font-weight: bold;
+      border-radius: 12px;
+      padding: 0.5rem 0.9rem;
+      line-height: 1.45;
+    }
+    .disclaimer-bubble::after {
+      content: "";
+      position: absolute;
+      left: -5.5px;
+      top: 50%;
+      width: 9px;
+      height: 9px;
+      background: #FFF9F2;
+      border-left: 1.5px solid #F3CEAD;
+      border-bottom: 1.5px solid #F3CEAD;
+      transform: translateY(-50%) rotate(45deg);
+    }
 
     /* 🎯 模擬ルーレット */
     .tool-btn {
@@ -678,7 +748,12 @@
         <div class="scene-filter-title">✨ 注目・シーン別で探す</div>
         <div id="sceneChips" class="scene-chips"></div>
       </div>
-      <div id="reviewDisclaimerMain" class="review-disclaimer" style="display:none;">💬 配信内の実食時の感想をもとに要約しています。</div>
+      <div id="reviewDisclaimerMain" class="review-disclaimer" style="display:none;">
+        <div class="disclaimer-chat">
+          <img class="disclaimer-avatar" src="rio-icon.png" alt="竹辺莉央" onerror="this.style.display='none'" />
+          <div class="disclaimer-bubble">実食時の感想をもとに要約しています！</div>
+        </div>
+      </div>
       <div id="souvenirList" class="souvenir-list"><p style="padding:1rem; margin:0; color:var(--muted-text);">データを読み込み中です...</p></div>
     </section>
   </main>
@@ -947,10 +1022,10 @@
       const hasReviews = list.some(i => i.review);
       const pickupHtml = pickups.length > 0 ? `` : "";
 
-      detailEl.innerHTML = `
+        detailEl.innerHTML = `
         <div class="detail-header"><h3>${ep ? `第${ep.no}回 ` : ""}${esc(prefName)}編</h3><span class="badge" style="background:${badgeColor};">${badgeText}</span></div>
         ${(selectYt || reviewYt) ? videosHtml : ""}${pickupHtml}
-        ${list.length > 0 ? `${hasReviews ? `<div class="review-disclaimer">💬 配信内の感想をもとに要約しています。</div>` : ""}<div class="souvenir-list">${list.map(item => createItemRow(item, false)).join("")}</div>` : `<p style="margin:0;">※お土産（食べよう）のデータは実食配信後に追加予定です！</p>`}
+        ${list.length > 0 ? `${hasReviews ? `<div class="review-disclaimer"><div class="disclaimer-chat"><img class="disclaimer-avatar" src="rio-icon.png" alt="竹辺莉央" onerror="this.style.display='none'" /><div class="disclaimer-bubble">実食時の感想をもとに要約しています！</div></div></div>` : ""}<div class="souvenir-list">${list.map(item => createItemRow(item, false)).join("")}</div>` : `<p style="margin:0;">※お土産（食べよう）のデータは実食配信後に追加予定です！</p>`}
       `;
     }
 
