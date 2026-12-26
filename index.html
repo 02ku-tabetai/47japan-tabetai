@@ -823,7 +823,7 @@
     </div>
   </div>
 
-  <footer id="siteFooter"></footer>
+  <footer><div id="siteFooter"></div><button type="button" onclick="openPrivacyModal()" style="margin-top:0.55rem; background:none; border:none; padding:0; color:var(--muted-text); font-family:inherit; font-size:0.76rem; text-decoration:underline; cursor:pointer;">🔒 アクセス解析・プライバシーポリシーについて</button></footer>
 
   <script src="data.js?v=6"></script>
   <script>
@@ -1573,7 +1573,24 @@
       renderStats(); renderSceneChips(); renderAll();
     }
 
+    function openPrivacyModal() {
+      const bg = document.getElementById("contactModalBg");
+      document.getElementById("contactModalTitle").textContent = "🔒 アクセス解析・プライバシーポリシー";
+      document.getElementById("contactModalBody").innerHTML = `
+        <div style="line-height:1.7; font-size:0.84rem;">
+          <p style="margin-top:0;"><strong>1. アクセス解析ツールについて</strong><br>
+          当サイトでは、サイトの利用状況の把握や改善のため、Googleによるアクセス解析ツール「Googleアナリティクス（GA4）」を利用しています。</p>
+          <p>Googleアナリティクスはデータの収集のためにCookie（クッキー）等を使用しています。収集されるデータ（閲覧ページや端末情報など）は匿名で処理されており、個人を特定するものではありません。</p>
+          <p>この機能は、お使いのブラウザの設定でCookieを無効にするか、「Google アナリティクス オプトアウト アドオン」を利用することで収集を拒否することができます。</p>
+          <p>Google社によるデータの収集・処理の仕組みについては、以下の公式ページをご覧ください。<br>
+          <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener" style="color:var(--done-orange); font-weight:bold;">▶ Google のサービスを使用するサイトやアプリから収集した情報の Google による使用 ↗</a></p>
+          <p style="margin-bottom:0;"><strong>2. お問い合わせフォームについて</strong><br>
+          お問い合わせフォームから送信いただいた内容は、誤情報の修正や掲載確認などのお問い合わせ対応のみに利用し、第三者に開示・提供することはありません。</p>
+        </div>`;
+      bg.classList.add("open");
+    }
     function openContactModal() {
+      document.getElementById("contactModalTitle").textContent = "📩 誤情報のご報告・お問い合わせ";
       const bg = document.getElementById("contactModalBg"), body = document.getElementById("contactModalBody"), rawUrl = (SITE_CONFIG.contactFormUrl || "").trim();
       if (!rawUrl) body.innerHTML = `<p style="margin:0;">現在、連絡フォームを準備中です。</p>`;
       else if (rawUrl.includes("docs.google.com/forms/")) {
