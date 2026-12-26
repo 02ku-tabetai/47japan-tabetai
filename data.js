@@ -6,7 +6,7 @@ const SITE_CONFIG = {
   title: "竹辺と一緒に47都道府県 〜美味しいもの見つけよう・食べよう〜",
   subtitle: "Vtuber「竹辺莉央」が毎月ルーレットで決まった都道府県のお土産を「見つけよう」で選び、「食べよう」で実食！\nここは経過と商品を検索できる非公式アーカイブサイトです。",
   playlistId: "PLdS9Xt67FhZc37zpTZ0pQCYrDocpaWdEh",
-  contactFormUrl: "", // ★ すでにGoogleフォームURLがある場合はここに貼り直してください
+  contactFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeM_lG8y4OJxtwZsSVOc7gHTz_RqnGcbG76ImLir-kyEwbD0w/viewform?usp=header", // ★ すでにGoogleフォームURLがある場合はここに貼り直してください
   disclaimer: "※当サイトはファンによる非公式アーカイブサイトであり、ご本人様および所属事務所様とは一切関係ありません。",
 
   sheetItemsCsvUrl: "https://docs.google.com/spreadsheets/d/193yK4RAnHHKavlZMwAaC0JX5S_Xrdd2PRhkdFqh-jq8/edit?gid=1644215093#gid=1644215093",
